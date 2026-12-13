@@ -1,0 +1,170 @@
+[
+  [
+    "Physics",
+    "Cambridge Lower Secondary",
+    "cambridge-lower-secondary",
+    "#52E3B3",
+    "#30C9E8",
+    "EN"
+  ],
+  [
+    "Physics",
+    "Cambridge IGCSE",
+    "cambridge-igcse",
+    "#26DDF1",
+    "#3A88FA",
+    "EN"
+  ],
+  [
+    "Physics",
+    "Cambridge AS & A Level",
+    "cambridge-as-a-level",
+    "#69B6FF",
+    "#AB91FF",
+    "EN"
+  ],
+  [
+    "Physics",
+    "IB Diploma Physics",
+    "ib-dp",
+    "#BFA5FF",
+    "#46DDEF",
+    "EN"
+  ],
+  [
+    "Physics",
+    "IPA SMP · Fase D",
+    "smp-fase-d",
+    "#8CDD8C",
+    "#42D9BE",
+    "ID"
+  ],
+  [
+    "Physics",
+    "IPA SMA · Fase E",
+    "sma-fase-e",
+    "#70E2C4",
+    "#35A9F2",
+    "ID"
+  ],
+  [
+    "Physics",
+    "Fisika SMA · Fase F",
+    "sma-fase-f",
+    "#F6BE70",
+    "#32CFE9",
+    "ID"
+  ],
+  [
+    "Physics",
+    "TKA Fisika",
+    "tka-fisika",
+    "#FFB142",
+    "#FFD676",
+    "ID"
+  ],
+  [
+    "Physics",
+    "OSN IPA SMP",
+    "osn-smp",
+    "#F8D97D",
+    "#83D190",
+    "ID"
+  ],
+  [
+    "Physics",
+    "OSN Fisika SMA",
+    "osn-sma",
+    "#FF9871",
+    "#FFD07A",
+    "ID"
+  ],
+  [
+    "Physics",
+    "CSCA Physics",
+    "csca",
+    "#F0A5AC",
+    "#FDBA7E",
+    "EN"
+  ],
+  [
+    "Physics",
+    "K13 · arsip",
+    "k13-archive",
+    "#A9BED1",
+    "#A7AFE6",
+    "ID"
+  ],
+  [
+    "Math",
+    "SD · Fase C",
+    "sd-fase-c",
+    "#FF806D",
+    "#FFC78A",
+    "ID"
+  ],
+  [
+    "Math",
+    "SMP · Fase D",
+    "smp-fase-d",
+    "#F17EAD",
+    "#FF9A7B",
+    "ID"
+  ],
+  [
+    "Math",
+    "SMA · Fase E",
+    "sma-fase-e",
+    "#FFAD7D",
+    "#FFD297",
+    "ID"
+  ],
+  [
+    "Math",
+    "SMA · Fase F",
+    "sma-fase-f",
+    "#DE97EF",
+    "#FF866F",
+    "ID"
+  ],
+  [
+    "Math",
+    "Cambridge Lower Secondary / Checkpoint",
+    "cambridge-checkpoint",
+    "#B7A0F2",
+    "#F68CA8",
+    "EN"
+  ],
+  [
+    "Math",
+    "Cambridge IGCSE",
+    "cambridge-igcse",
+    "#FFC087",
+    "#FF7F9D",
+    "EN"
+  ],
+  [
+    "Math",
+    "Cambridge AS & A Level",
+    "cambridge-as-a-level",
+    "#E0A9FF",
+    "#FFB48B",
+    "EN"
+  ],
+  [
+    "Math",
+    "IB Diploma Mathematics",
+    "ib-dp",
+    "#D097EC",
+    "#F6ACCB",
+    "EN"
+  ],
+  [
+    "PlayLab",
+    "Roblox Studio Tutorials",
+    "roblox-studio",
+    "#72F3A5",
+    "#FFBD54",
+    "EN"
+  ]
+]
