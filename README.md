@@ -6,6 +6,8 @@ Ruang kerja untuk merencanakan video edukasi fisika: dari topik hingga draf judu
 
 **Mulai di sini:** [Playbook Produksi dan Katalog Pelajaran](docs/PRODUCTION-PLAYBOOK.md) untuk preset video, alur narasi dan worksheet, contoh rilis, serta evaluasi tooling animasi.
 
+**Tutorial praktik (English):** [YouTube Production Starter](youtube-production/README.md) untuk guru Physics, Math, Biology, dan Chemistry. Render contoh 1080p dan pasangkan dengan worksheet.
+
 **Aset visual:** [Brand Kit · Subscribe + Bell](brand-kit/subscribe/README.md) untuk palet kurikulum, ikon, dan overlay transparan Physics, Math, dan PlayLab.
 
 ## Referensi kurikulum
