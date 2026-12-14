@@ -21,7 +21,8 @@ By the end of this guide, you’ll be able to:
 6. [Quality checklist before publishing](youtube-production/README.md#quality-checklist-before-publishing)
 7. [Drafts and developer reference](#drafts-and-developer-reference)
 8. [Prepare your own lesson with ChatGPT](#prepare-your-own-lesson-with-chatgpt)
-9. [Conclusion](#conclusion)
+9. [Complete your first lesson with your own voice](#complete-your-first-lesson-with-your-own-voice)
+10. [Conclusion](#conclusion)
 
 ## Make your first video on Windows
 
@@ -46,6 +47,8 @@ By the end of this guide, you’ll be able to:
    The first run downloads Python and Manim for you. You don’t need to install them separately.
 
 4. **Play the result.** Inside `youtube-production`, open `media → videos → speed_time_demo → 1080p30`, then play `SpeedTimeDemo.mp4`. The clip has no sound. You should see the graph, a short pause, and the answer **12 m**.
+
+For the finished version, [record your own voice and render the full lesson](#complete-your-first-lesson-with-your-own-voice).
 
 **Next:** The [YouTube Production Starter](youtube-production/README.md) shows how to add your own voice, use the matching worksheet, and adapt the example for Mathematics, Biology, or Chemistry. You don’t need FFmpeg to make the first silent clip; install it when you’re ready to add audio.
 
@@ -222,9 +225,34 @@ Start a private chat or project. Provide only the permitted syllabus excerpt or 
 
 Mark the row **Ready to render** once the objective and source are verified, the script and worksheet test the same skill, and the chosen recordings and visual assets are ready. Render on your computer or adapt a copy of the [Colab example](youtube-production/README.md#make-the-video-in-the-cloud-phone-or-tablet). The stock notebook renders the demo only; it does not turn a ChatGPT prompt into a finished video. Play the preview all the way through on a phone. Check the calculations, labels, captions, audio, and any private information that might appear. Verify student materials separately from the teacher key. Follow the [publishing checklist](youtube-production/README.md#quality-checklist-before-publishing) before releasing anything, and test the exact public video link before adding a QR code to the student release.
 
+## Complete your first lesson with your own voice
+
+**Finish line:** `first-own-voice-lesson.mp4` plays in Full HD with your own narration, a speed–time graph, a thinking pause, the worked answer **12 m**, and a follow-up problem. There is no synthetic voice or background music. The worksheet and teacher answer stay separate.
+
+### Run the project from your browser
+
+1. Play the silent quick-start clip first. Then open the [Own-Voice Lesson notebook in Colab](https://colab.research.google.com/github/sugeng-riyanto/Physics-Ecosystem/blob/main/youtube-production/own_voice_lesson_colab.ipynb). Use a standard CPU runtime.
+2. Record the four English lines printed in the notebook. Keep your original file extensions. Name the takes **01-opening**, **02-predict**, **03-explain**, and **04-practice** (for example, `01-opening.m4a`). Listen to each take before uploading. You do not need to record the thinking pause; the renderer inserts it.
+3. Run the cells in order: **Install → Upload the four takes → Render and play → Download**. The notebook reads only the selected takes from its temporary cloud runtime. It does not mount Drive, connect to a voice service, or publish your video. Use the local route below if you prefer not to send audio to Colab.
+4. Download `first-own-voice-lesson.mp4` and the draft SRT captions before ending the session. Review the SRT against your recording; if you changed the wording, edit the captions too. Try the [matching worksheet](youtube-production/README.md#3-pair-the-animation-with-a-worksheet) on a new example.
+
+**Local route:** Follow your operating system's [dependency instructions](youtube-production/README.md#notes-for-all-three-systems). Install FFmpeg and ffprobe, and make sure Python and `uv` are available to that Python environment (`python -m pip install uv`). From the downloaded `youtube-production` folder, run `python own_voice_lesson.py "/path/to/private-lesson-folder"`. On Windows, use `py` in place of `python` if that is how you normally start Python. The folder must contain the same four takes. The script writes the MP4 and SRT there. Keep this folder outside your Git checkout so the intermediate audio cannot be committed by mistake.
+
+### Checklist: how to know it worked
+
+| Stage | Pass when… | If it doesn’t pass |
+| --- | --- | --- |
+| ☐ Setup | Colab's Install cell completes, or the silent demo runs locally and shows **12 m**. | Rerun installation after a runtime reset. Locally, check the folder, Python, Manim dependencies, and FFmpeg. |
+| ☐ Scope and plan | The spreadsheet links one lesson ID to a verified source page and a measurable objective. | Open the original PDF and check the edition, level, page, and objective before proceeding. |
+| ☐ Original recordings | All four correctly named takes open, and every word is clear in **your own voice**. | Rename or re-record the affected take; keep its real file extension. |
+| ☐ Technical export | The output is 1920 × 1080 at 30 fps, with one video stream and one stereo audio stream. It plays from start to finish. | Read the render error first. Check for unreadable or missing takes, then rerun that step. |
+| ☐ Timing and captions | The prediction pause comes before the answer; the graph and captions match what you say. The last word is audible. | Review the take order, edit draft caption text and timing, or record the one take again. |
+| ☐ Teaching and phone check | The axes show speed in m/s and time in s. The worked example gives **12 m**, and the new example gives **10 m**. Labels are readable on a phone. | Check the area calculation and axes, simplify crowded visuals, then play the exported file again. |
+| ☐ Ready to share | The student worksheet contains no answer key or private information. The preview has been reviewed before anything goes public. | Keep the draft private until concept, rights, audience settings, and access checks are complete. |
+
 ## Conclusion
 
 - **Video:** You’re done with the first exercise when `SpeedTimeDemo.mp4` plays and shows **12 m** after the pause. It’s a silent practice clip.
 - **Lesson draft:** You’re ready to review when the learning goal, explanation, and worksheet all test the same idea. Try a new example to check whether students can apply it.
 
-When you’re ready to make a full lesson, [add your own voiceover and use the matching worksheet](youtube-production/README.md#2-render-the-example-and-check-it). Review the result before publishing.
+- **Finished lesson:** [Render the own-voice version](#complete-your-first-lesson-with-your-own-voice) and complete the checklist before sharing.
