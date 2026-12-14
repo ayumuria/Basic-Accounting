@@ -2,7 +2,7 @@
 
 Make a short teaching video or plan a physics lesson. You can try the video example **without installing Creator Studio**.
 
-- **Teachers and first-time users:** [Make your first video on Windows](#make-your-first-video-on-windows).
+- **Teachers and first-time users:** Make your first video on [Windows](#make-your-first-video-on-windows), [macOS](youtube-production/README.md#macos-quick-start), or [Linux](youtube-production/README.md#linux-quick-start-ubuntu-and-debian).
 - **If you want the planning app:** [Run Creator Studio locally](#run-creator-studio-locally).
 
 ## Make your first video on Windows
