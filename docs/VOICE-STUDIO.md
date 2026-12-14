@@ -1,19 +1,20 @@
-# Rekam sampel suara untuk Physics Ecosystem
+# Record a voice sample for Physics Ecosystem
 
-Buka **Voice Studio** dari Creator Studio, atau `http://127.0.0.1:18081/voice-studio` di Chrome/Edge pada PC yang menjalankan aplikasi. Pilih bahasa, gaya, lalu pilih **Mulai rekam**. Beri izin mikrofon ke browser; kamera tidak diminta. Tunggu hitung mundur, sisakan sekitar satu detik hening, baca teksnya, lalu **Berhenti**. Tunggu **Tersimpan di database lokal**, lalu putar pratinjau atau unduh salinan.
+Open **Voice Studio** from Creator Studio, or visit `http://127.0.0.1:18081/voice-studio` in Chrome or Edge on the computer running the app. Select a language and style, then select **Start recording** (**Mulai rekam** in the Indonesian interface). Allow microphone access. Camera access is not requested. Wait for the countdown, leave about one second of silence, and read the sample. Select **Stop** (**Berhenti**) and wait for the local save message (**Tersimpan di database lokal**). Then play the preview or download a copy.
 
-## Delapan take
+## Record eight takes
 
-Mulai dari **Santai** (Bahasa Indonesia dan English), lalu **Semangat**, **Profesional**, dan **Formal**. Santai adalah titik awal untuk narasi sehari-hari; Semangat untuk pembuka atau prediksi, Profesional untuk uraian konsep, Formal untuk metode dan kesimpulan. Setiap take memakai topik fisika yang sama agar perbedaan ritme dan ekspresi mudah dibandingkan.
+Record each style in both English and Bahasa Indonesia. Start with **Relaxed** (**Santai**), then try **Energetic** (**Semangat**), **Professional** (**Profesional**), and **Formal**. Use Relaxed for everyday narration, Energetic for openings or predictions, Professional for concept explanations, and Formal for methods and conclusions. Use the same physics topic in each take so you can compare pacing and expression.
 
-- Ruangan tenang, posisi mikrofon stabil sekitar 15–20 cm dan sedikit di samping mulut. Jangan pakai backsound, reverb, atau noise gate saat merekam sampel.
-- `/` adalah jeda pendek, `//` satu ketukan lebih panjang. Jangan membacakan simbol. Huruf kapital pada ejaan bantu menandai tekanan suku kata.
-- Untuk English, baca baris asli dengan suara sendiri. Ejaan bantu Indonesia hanya perkiraan. Pelankan bunyi baru, bukan seluruh kalimat. Latih *th* seperti *think* dan *this*, serta *r* Inggris yang tidak digulung. Tombol kata memakai suara en-US **lokal** jika browser menyediakannya.
-- Rekaman selesai disimpan ke PostgreSQL lokal bila dikonfigurasi. Jika database mati, unduh hasilnya sebelum tab ditutup. Tidak ada unggahan ke layanan suara atau ke YouTube. Maksimum tiga menit per take.
+- Choose a quiet room. Keep the microphone steady, roughly 15–20 cm from your mouth and slightly to one side. Record without background music, reverb, or a noise gate.
+- `/` marks a short pause; `//` marks a longer beat. Do not read the symbols aloud. Capital letters in the pronunciation guide mark syllable stress.
+- Read the original English line in your own voice. The Indonesian phonetic guide is approximate. Slow down on unfamiliar sounds, not the whole sentence. Practise the *th* sounds in *think* and *this* and an unrolled English *r*. The word button uses a local en-US voice if the browser provides one.
+- Completed recordings are saved to local PostgreSQL when configured. If the database is unavailable, download the recording before closing the tab. Nothing is uploaded to a voice provider or to YouTube. Each take is limited to three minutes.
 
-Rekaman manusia dapat digunakan sebagai narasi tanpa kloning. Jika nanti dipakai untuk membuat atau memperbarui voice model, kirim sampel secara sengaja dan minta persetujuan terpisah sebelum menggunakan penyedia. Tidak ada angka kemiripan yang dijanjikan. Bandingkan karakter suara, artikulasi, ritme, dan naturalitas lewat uji dengar. 
+You can use the original recording as narration without cloning it. Before sending a sample to a provider to create or update a voice model, obtain separate approval. No similarity score is promised. Listen for tone, articulation, rhythm, and natural phrasing.
 
-## Penyimpanan lokal
-Set `VOICE_DATABASE_URL` untuk database PostgreSQL terpisah yang dimiliki pengguna aplikasi. Migrasi dibuat otomatis, terpisah dari database draf. Gunakan socket Unix privat atau jaringan privat; prototipe Voice Studio hanya untuk satu pengguna di loopback dan belum mempunyai login. Jangan meneruskannya melalui reverse proxy publik. Batas pustaka: 100 rekaman, 8 MiB per rekaman, 160 MiB total audio. Audio singkat dan metadata tersimpan atomik dalam PostgreSQL; siapkan pg_dump dan uji restore sebelum memindahkannya. Untuk versi multi-pengguna di VPS, tambahkan autentikasi, pembatasan akses per pemilik, dan penyimpanan file privat bila volume audio tumbuh.
+## Local storage
 
-Dari halaman utama, buka **Voice Library** untuk menambahkan WAV/WEBM/OGG/M4A, memutar, mengunduh, mengganti metadata, atau menghapus entri. Hapus entri tidak menghapus arsip asli. General American adalah target pelafalan untuk narasi English, bukan perubahan pada sampel. Direktori `local-voice/` diabaikan Git dan tidak boleh diunggah ke repo publik.
+Set `VOICE_DATABASE_URL` to a separate PostgreSQL database owned by the app user. Its migrations run automatically and are separate from the draft database. Use a private Unix socket or private network. The current single-user prototype runs on loopback and has no login. Do not expose it through a public reverse proxy. The library limits are 100 recordings, 8 MiB per recording, and 160 MiB of audio in total. Short audio files and metadata are saved together in one PostgreSQL transaction. Use `pg_dump` and test a restore before moving the database. For a multi-user VPS, add authentication, enforce access per owner, and consider private file storage as audio volume grows.
+
+From the home page, open **Voice Library** to add WAV, WEBM, OGG, or M4A files, play or download them, edit metadata, or remove an entry. Removing an entry does not erase the original archive. General American is a pronunciation target for English narration; it does not change the original sample. Git ignores `local-voice/`. Do not upload it to the public repository.

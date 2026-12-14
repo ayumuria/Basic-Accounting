@@ -1,99 +1,99 @@
-# Physics Ecosystem: Playbook Produksi dan Katalog Pelajaran
+# Physics Ecosystem: Production Playbook and Lesson Catalogue
 
-Diperbarui 11 Desember 2026. Mulai di sini jika ingin mengulang produksi video fisika, pembahasan soal, atau lembar latihan. Panduan ini mendokumentasikan pekerjaan produksi terpisah dari pratinjau otomatis Creator Studio. Tidak ada perubahan aplikasi, akses publikasi, atau deployment bersama dokumen ini.
+Originally updated on 11 December 2026. Start here to reproduce a physics lesson, a worked paper, or a practice worksheet. This guide describes production work outside Creator Studio's automatic previews. It does not change the app, publishing access, or deployment.
 
-## Panggil saat dibutuhkan
+## Choose a production preset
 
-| Kebutuhan | Preset | Paket hasil |
+| Lesson type | Preset | Deliverables |
 | --- | --- | --- |
-| Konsep singkat | `concept-short`: 5 menit, satu tujuan utama | MP4, thumbnail, subtitle dan deskripsi |
-| Pendalaman konsep | `concept-deep`: 10 menit, satu cerita visual, contoh hitungan, satu pertanyaan transfer | Paket video dan worksheet/kunci terpisah |
-| Praktikum atau proses bertahap | `practical`: titik awal 15 menit, metode, data, ketidakpastian dan evaluasi | Paket video dan lembar kerja dengan bukti penilaian |
-| Ringkasan satu bab | `chapter-deep`: gunakan durasi sesuai brief; contoh Kinematics 20 menit | Video ber-chapter, worksheet dan kunci guru |
-| Pembahasan paper terstruktur | `past-paper-theory`: acuan 35 menit, tiap soal diberi nomor asli dan pembahasan berurutan | Video, chapter dan catatan miskonsepsi |
-| Pembahasan pilihan ganda | `past-paper-mcq`: acuan 35 menit, pilihan, waktu berpikir, alasan jawaban | Video, chapter, dan Concept Lab jika relevan |
+| Short concept lesson | `concept-short`: 5 minutes, one main goal | MP4, thumbnail, subtitles, and description |
+| In-depth concept lesson | `concept-deep`: 10 minutes, one visual story, one worked calculation, and one transfer question | Video package, student worksheet, and separate answer key |
+| Practical or multi-step process | `practical`: start with 15 minutes for method, data, uncertainty, and evaluation | Video and worksheet with evidence for assessment |
+| Chapter summary | `chapter-deep`: use the duration in the brief; the Kinematics example runs 20 minutes | Video with chapters, student worksheet, and teacher key |
+| Structured past-paper walkthrough | `past-paper-theory`: start with 35 minutes; work through questions in their original numbering and order | Video, chapters, and notes on misconceptions |
+| Multiple-choice walkthrough | `past-paper-mcq`: start with 35 minutes; show choices, thinking time, and reasoning | Video, chapters, and Concept Lab where useful |
 
-Durasi di atas adalah preset produksi, bukan durasi resmi ujian. Mulai dari tujuan belajar; jangan memperpanjang naskah dengan filler. Untuk bab atau soal berbahasa Inggris, gunakan professional English; untuk Kurikulum Nasional, default Bahasa Indonesia. Boleh mencakup beberapa proses Bloom dalam satu video: tulis satu tujuan utama dan tambahkan keterampilan yang benar-benar diperiksa. Rujuk [peta silabus](SYLLABUS-MAP.md), [panduan kedalaman](LEARNING-DEPTH.md), dan [referensi silabus](SYLLABUS-REFERENCES.md). Kata kerja resmi dibedakan dari peta kedalaman pedagogis.
+These are production presets, not official examination durations. Start from the learning goal and avoid filler. Use professional English for English-language chapters or papers, and default to Bahasa Indonesia for Kurikulum Nasional. A video can cover more than one Bloom process: write one main objective, then add only the skills the lesson actually checks. See the [syllabus map](SYLLABUS-MAP.md), [learning-depth guide](LEARNING-DEPTH.md), and [syllabus references](SYLLABUS-REFERENCES.md). Keep official command words separate from the teaching depth map.
 
-Contoh brief yang bisa disalin:
+Copy this sample brief to get started:
 
 ```text
-Gunakan preset chapter-deep, AS Physics: Kinematics, English, 20:00.
-Pakai PDF dan MD sebagai sumber. Verifikasi angka, rumus, dan gambar dari keduanya.
-Target: siswa membaca grafik gerak, memilih persamaan, dan memisahkan komponen proyektil.
-Gunakan narasi Professional pemilik, dengan jeda alami. Buat video, thumbnail,
-subtitle Inggris, chapter/deskripsi, worksheet siswa dan kunci guru terpisah.
-Siapkan untuk ditinjau. Jangan unggah atau ubah visibilitas tanpa instruksi untuk rilis ini.
+Use the chapter-deep preset for AS Physics: Kinematics, in English, 20:00.
+Use the PDF and Markdown sources. Check the numbers, equations, and diagrams against both.
+Goal: learners can read motion graphs, select equations, and separate projectile components.
+Use the owner's Professional narration with natural pauses. Prepare the video, thumbnail,
+English subtitles, chapters and description, student worksheet, and separate teacher key.
+Prepare the package for review. Do not upload or change visibility without release instructions.
 ```
 
-## Alur produksi
+## Production workflow
 
-1. **Baca sumber.** Catat silabus, seri/tahun, kode paper, nomor soal dan lokasi halaman bila berlaku. Jika PDF merupakan scan, render halaman, lakukan OCR lokal bila perlu, lalu cocokkan rumus dan label diagram dengan MD dan gambar. OCR bukan sumber kebenaran. Jangan menyalin halaman berhak cipta, logo, atau seluruh naskah/mark scheme ke output publik. Gunakan parafrasa, contoh orisinal dan gambar ulang teknis.
-2. **Susun naskah.** Pembuka: pertanyaan pemantik, gambaran materi, dan tujuan. Isi: penjelasan dengan jembatan antartopik, langkah hitungan seperti di papan tulis, notasi konsisten, dan kesempatan berpikir sebelum jawaban. Penutup: jawab tujuan awal, luruskan miskonsepsi, beri soal transfer atau arah video berikutnya. Bedakan kelajuan (speed), kecepatan (velocity), dan makna tanda untuk gerak satu dimensi.
-3. **Gambar dan animasikan yang perlu dijelaskan.** Diagram garis/technical schematic, satu perubahan penting per langkah, label besar untuk HP. Warna membedakan peran; teks atau bentuk tetap membawa arti dalam grayscale. Pada grafik gerak, sinkronkan posisi troli, penanda waktu, garis nol, dan area. Pada proyektil, gerakkan dua benda dengan jam yang sama.
-4. **Narasi sebelum render final.** Gunakan model atau rekaman Professional yang sudah disetujui pemilik, terpisah untuk EN dan ID. Pertahankan tempo alami, jeda antaride, dan cek pelafalan angka, satuan, serta istilah. Untuk contoh Kinematics, narasi dirender dengan mesin lokal, visual memakai Python/Pillow dan video dirakit dengan FFmpeg. Pratinjau TTS sistem di Creator Studio berbeda dari narasi final; lihat [panduan render dan review](VIDEO-RENDER.md). Jika memakai musik, catat sumber/lisensi, rendahkan di bawah narasi, dan jangan mengganggu jeda berpikir.
-5. **Buat dua keluaran latihan.** Worksheet siswa berisi tujuan atau tugas, pertanyaan dan ruang kerja; jangan sertakan jawaban. Kunci guru memisahkan metode, hasil, satuan, alasan, pembagian poin dan alternatif yang sah. Petakan setiap soal ke tujuan dan chapter video. PDF A4 cocok untuk cetak; DOCX, HTML responsif, EPUB atau flipbook dibuat bila diminta. Katalog publik hanya memuat materi yang diizinkan untuk siswa, bukan kunci.
-6. **Periksa file sebelum menyerahkan.** Verifikasi durasi aktual, pemutaran penuh MP4, level audio, cuplikan narasi kritis, keterbacaan diagram dan thumbnail, urutan subtitle, serta kesesuaian deskripsi/chapter. Cek sendiri perhitungan, tanda, satuan, dan kunci. Untuk edisi yang akan tayang, periksa status audiens dan hak pakai, unggah ke kanal yang benar, lalu cek URL dan visibilitas langsung. Jika hasil upload tidak pasti, periksa Studio sebelum mencoba lagi. Pilot ini tidak memerlukan vidIQ.
-7. **Simpan catatan rilis.** Tulis kode/topik, bahasa, durasi aktual, versi, chapter, status (`draft`, `reviewed`, `public`), URL video jika memang publik, URL halaman pendamping, daftar aset, dan hasil QA. Pisahkan draft privat dari URL rilis yang sudah terverifikasi.
+1. **Read the sources.** Record the syllabus, series and year, paper code, question number, and page when relevant. For a scan, render the page, run local OCR if needed, and check equations and diagram labels against the Markdown and page image. Verify OCR rather than treating it as the source of truth. Do not publish copyrighted pages, logos, full question papers, or mark schemes. Use paraphrases, original examples, and redrawn technical diagrams.
+2. **Write the script.** Open with a question, a short preview, and the objective. In the main section, connect ideas, show calculations as you would on a board, use consistent notation, and pause before the answer. Close by answering the opening objective, correcting a misconception, and offering a transfer question or next lesson. Distinguish speed (*kelajuan*) from velocity (*kecepatan*), and explain signs in one-dimensional motion.
+3. **Draw and animate what needs explaining.** Use line diagrams or technical schematics, one important change per step, and labels large enough to read on a phone. Colour can mark different roles; also use labels or shapes that work in grayscale. For motion graphs, synchronise trolley position, the time marker, the zero line, and the shaded area. In a projectile example, use the same clock for both objects.
+4. **Record narration before the final render.** Use the owner's approved Professional recording or voice model, separately for English and Indonesian. Keep a natural pace with pauses between ideas. Check how numbers, units, and technical terms sound. The Kinematics example used a local narration engine, Python/Pillow for visuals, and FFmpeg for assembly. Creator Studio's built-in text-to-speech preview is not the final narration. See the [render and review guide](VIDEO-RENDER.md). If you use music, document its source and licence, keep it below the voice, and preserve thinking pauses.
+5. **Prepare two practice files.** Give students the objective or task, questions, and working space without the answers. In the teacher key, show the method, result, units, reasoning, mark allocation, and valid alternatives. Map each question to a learning goal and a video chapter. Use A4 PDF for printing. Produce DOCX, responsive HTML, EPUB, or a flipbook if requested. Keep teacher keys out of the public student catalogue.
+6. **Check the files before delivery.** Verify the final duration, playback from start to finish, audio levels, key narration passages, readable diagrams and thumbnail, subtitle order, and the match between description and chapters. Independently check calculations, signs, units, and answers. For publication, verify the audience setting and rights, upload to the correct channel, and check the URL and visibility. If the upload result is unclear, check Studio before trying again. This pilot does not require vidIQ.
+7. **Record the release.** Note the lesson code and topic, language, actual duration, version, chapters, status (`draft`, `reviewed`, `public`), video URL once public, companion page, assets, and QA results. Keep private drafts separate from verified public URLs.
 
-## Contoh yang sudah dibuat
+## Published examples
 
-| Pelajaran | Status yang tercatat | Aset dan pola yang bisa dipakai |
+| Lesson | Recorded status | Assets and reusable patterns |
 | --- | --- | --- |
-| IGCSE Physics 0625/42, May/June 2024 | [Video revisi Public](https://www.youtube.com/watch?v=fYiufOPJSDM) | Pembahasan teori 35 menit, soal bernomor, alur pemecahan, diagram baru tanpa logo Cambridge |
-| IGCSE Physics 0625/22, May/June 2024 | [Video Public](https://www.youtube.com/watch?v=l80t56EwJy0) dan [Concept Lab](https://sugeng-riyanto.github.io/ASA-Summaries/physics-ecosystem/igcse/0625-22-mj-2024/) | 40 soal, chapter per soal, hitung mundur, dua kuis YouTube, enam model web. Di video, jeda dan visual bukan kontrol interaktif; model web benar-benar bisa dicoba |
-| AS Physics Kinematics, English | [Video Public](https://www.youtube.com/watch?v=fwzRsWCTnZE); aset guru tetap privat | MP4 20:00, 12 chapter, 206 subtitle, lima jeda berpikir, thumbnail dan deskripsi. Worksheet A4: enam soal orisinal, 40 marks, saran 45 menit. PDF kunci guru terpisah, berisi reasoning, pembagian poin dan pemetaan chapter |
+| IGCSE Physics 0625/42, May/June 2024 | [Revised public video](https://www.youtube.com/watch?v=fYiufOPJSDM) | A 35-minute theory walkthrough with numbered questions, a worked approach, and original diagrams without the Cambridge logo |
+| IGCSE Physics 0625/22, May/June 2024 | [Public video](https://www.youtube.com/watch?v=l80t56EwJy0) and [Concept Lab](https://sugeng-riyanto.github.io/ASA-Summaries/physics-ecosystem/igcse/0625-22-mj-2024/) | 40 questions, a chapter per question, a countdown, two YouTube quizzes, and six web models. Pauses and graphics in the video are not interactive controls; learners can interact with the web models. |
+| AS Physics Kinematics, English | [Public video](https://www.youtube.com/watch?v=fwzRsWCTnZE); teacher assets remain private | A 20:00 MP4, 12 chapters, 206 subtitle entries, five thinking pauses, a thumbnail, and a description. The A4 worksheet has six original questions, 40 marks, and a suggested time of 45 minutes. The separate teacher PDF includes reasoning, mark allocation, and chapter mapping. |
 
-Untuk sesi Kinematics, cocokkan latihan dengan chapter: 01:04 vektor; 02:35 speed/velocity; 05:53 luas bertanda dan kemiringan grafik; 07:40 persamaan percepatan konstan; 09:19 pengereman; 11:02 jatuh bebas; 13:01 gerak dua tahap; 14:43 proyektil horizontal; 16:47 proyektil bersudut.
+Match Kinematics practice to these chapters: 01:04 vectors; 02:35 speed and velocity; 05:53 signed area and graph gradient; 07:40 constant-acceleration equations; 09:19 braking; 11:02 free fall; 13:01 two-stage motion; 14:43 horizontal projectiles; 16:47 projectiles launched at an angle.
 
-## Evaluasi tooling: Remotion dan motion.md
+## Tool evaluation: Remotion and motion.md
 
-- [Remotion](https://www.remotion.dev/) adalah mesin untuk membuat animasi dan video terprogram dengan React. [Prompt Showcase](https://www.remotion.dev/prompts) adalah galeri contoh; gunakan sebagai referensi visual, bukan bukti bahwa contoh menguji konsep fisika atau menyinkronkan suara milik kita.
-- [motion.md](https://motion.md/) adalah proyek berbeda yang mendokumentasikan alur Markdown/MDX ke video berbasis Remotion. Pemeriksaan paket registry `motion.md@0.0.1`: biner terdaftar, Node ≥18, tetapi komponen Voiceover pada paket tersebut belum menghasilkan audio. Tidak diuji end-to-end dan tidak dipasang pada Creator Studio. Jangan disamakan dengan [library Motion untuk animasi web](https://motion.dev/docs/quick-start).
-- **Uji berikutnya (belum dikerjakan):** cuplikan 15–30 detik pada proyek terpisah, grafik velocity–time yang sinkron dengan troli saat melalui v = 0 dan berbalik. Masukkan track suara Professional sebagai audio yang sudah jadi. Uji ketepatan adegan, label pada HP, sinkronisasi, hasil render, dan periksa lisensi penggunaan sebelum keputusan integrasi. Pertahankan alur Python/FFmpeg yang sudah berjalan sampai uji ini lulus.
+- [Remotion](https://www.remotion.dev/) creates programmatic animation and video in React. Use its [Prompt Showcase](https://www.remotion.dev/prompts) for visual references. The showcase does not establish the accuracy of a physics example or how well it syncs with our narration.
+- [motion.md](https://motion.md/) is a separate project documenting a Markdown/MDX-to-video workflow built on Remotion. A registry check of `motion.md@0.0.1` found a command-line executable and a Node ≥18 requirement, but its Voiceover component did not generate audio. It was not tested end to end or installed in Creator Studio. Do not confuse it with the [Motion web animation library](https://motion.dev/docs/quick-start).
+- **Next test (not yet run):** Use a separate project to make a 15–30 second clip that synchronises a velocity–time graph with a trolley as it passes through v = 0 and reverses direction. Import the finished Professional narration. Check scene accuracy, label readability on a phone, timing, render output, and licensing before deciding whether to integrate it. Keep the existing Python/FFmpeg workflow until this test passes.
 
-## Batas arsip publik
+## What belongs in the public archive
 
-Repo kode publik menyimpan panduan, sumber publik, konfigurasi contoh, dan metadata rilis yang boleh dibagikan. Rekaman mentah/master suara, kredensial, data siswa, scan soal, mark scheme, worksheet/kunci yang dimaksudkan privat, dan video yang belum diterbitkan tidak ikut diunggah. Pisahkan penyimpanan privat, periksa hak aksesnya, dan jangan memasukkan tautan privat ke dokumentasi publik. Rilis konten berikutnya memerlukan keputusan untuk versi dan visibilitasnya sendiri.
+The public repository holds guides, public sources, sample configurations, and release metadata approved for sharing. Do not upload raw recordings, voice masters, credentials, student data, exam scans, mark schemes, private worksheets or answer keys, or unpublished videos. Use separate private storage, verify access, and keep private links out of public documentation. Each future release needs its own decision on version and visibility.
 
 
-## Peta topik produksi: konsep → hukum/hubungan → model
+## Production topics: concepts, relationships, and models
 
-Peta ini menyusun playlist dan storyboard, bukan mengganti struktur silabus resmi. Satu konten boleh diberi lebih dari satu tag. **Konsep** adalah gagasan yang perlu dipahami. **Hukum atau hubungan** memberi prediksi yang dapat diuji. **Prinsip/model** menjelaskan pola serta batas berlakunya. Jangan memaksakan satu label kalau memang lebih tepat disebut hubungan matematika.
+Use this map to organise playlists and storyboards without replacing the official syllabus. One asset can have several tags. A **concept** is an idea learners need to understand. A **law or relationship** makes a testable prediction. A **principle or model** explains a pattern and where it applies. Use the most accurate label, such as mathematical relationship where appropriate.
 
-| Rumpun | Konsep | Hukum/hubungan | Model visual |
+| Area | Concept | Law or relationship | Visual model |
 | --- | --- | --- | --- |
-| Mechanics | Gerak, gaya, momentum | Hukum Newton | Troli dan grafik sinkron. Kekekalan momentum saat impuls eksternal dapat diabaikan. |
-| Thermal Physics | Suhu, kalor, energi internal | Hukum I Termodinamika | Piston; perlihatkan energi masuk/keluar dan definisikan tanda kerja yang dipakai. |
-| Light / Optics | Pembiasan, pemantulan, bayangan | Hukum Snell | Diagram sinar dengan garis normal; sudut diukur dari normal, bukan permukaan. |
-| Waves | Amplitudo, frekuensi, fase | Hubungan v = fλ | Dua pulsa bertemu; superposisi berlaku dalam model linear. |
-| Electricity | Arus, beda potensial, hambatan | Hukum Ohm untuk komponen ohmik pada kondisi tetap | Rangkaian arus tunak; konservasi muatan di simpul. |
-| Magnetism & Electromagnetism | Medan, fluks, induksi | Hukum Faraday dan aturan arah Lenz | Magnet masuk dan keluar kumparan; sambungkan pembacaan meter dengan perubahan fluks. |
-| Atomic & Nuclear | Isotop, peluruhan, waktu paruh | Peluruhan eksponensial | Populasi kecil dan besar dibandingkan dengan kurva harapan; kejadian individual tetap acak. |
-| Space Physics | Gravitasi, orbit, redshift | Gravitasi Newton dan hukum Kepler | Orbit sebagai jatuh bebas; bedakan vektor kecepatan dan percepatan. |
-| Modern Physics (tag lintas rumpun) | Foton, spektrum, probabilitas, relativitas | Pilih sesuai model: E = hf, selisih tingkat energi, atau transformasi relativistik | Mulai dari pembacaan alat, spektrum, titik detektor, atau jam; jangan gambar klasik sebagai fakta kuantum. |
+| Mechanics | Motion, force, momentum | Newton's laws | Synchronise trolleys and their graphs. Momentum is conserved when external impulse is negligible. |
+| Thermal Physics | Temperature, heating, internal energy | First law of thermodynamics | Use a piston to show energy transfers into and out of the system. Define the sign convention for work. |
+| Light / Optics | Refraction, reflection, images | Snell's law | Show rays and the normal. Measure angles from the normal, not the surface. |
+| Waves | Amplitude, frequency, phase | v = fλ | Show two pulses meeting. Superposition applies in the linear model. |
+| Electricity | Current, potential difference, resistance | Ohm's law for ohmic components under constant conditions | Use steady current in a circuit and show charge conservation at a junction. |
+| Magnetism & Electromagnetism | Field, flux, induction | Faraday's law and Lenz's rule for direction | Move a magnet into and out of a coil. Link the meter reading to the change in flux. |
+| Atomic & Nuclear | Isotopes, decay, half-life | Exponential decay | Compare small and large populations against the expected curve. Individual decay events are random. |
+| Space Physics | Gravitation, orbits, redshift | Newtonian gravitation and Kepler's laws | Show orbiting as continuous free fall and distinguish velocity from acceleration. |
+| Modern Physics (cross-topic tag) | Photons, spectra, probability, relativity | Choose a relationship that fits the model: E = hf, energy-level differences, or relativistic transformations | Start from a reading, spectrum, detector event, or clock. Do not present classical pictures as literal quantum behaviour. |
 
-## Standar visual: mulai dari yang dapat diukur
+## Visual standards: start with what can be measured
 
-- **Demo nyata → overlay model → persamaan → soal transfer.** Satu adegan menekankan satu perubahan. Kamera tetap, frame rate diketahui, dan skala berada di bidang gerak. Jika animasi diperlambat, beri label dan bedakan waktu simulasi dari waktu tayang.
-- **Satu jam untuk semua representasi.** Hitung koordinat, panah, penanda grafik dan penghitung waktu dari sumber waktu yang sama. Motion dapat digunakan untuk label dan transisi; jangan tambahkan easing ke koordinat fisika kecuali model memang memprediksi itu. Uji beberapa frame dengan hitungan manual, satu kondisi batas, dan satu kondisi yang diubah.
-- **Pisahkan rekaman, simulasi, dan prediksi.** Gunakan label berbeda dan jelaskan asumsi. Pada dua bola dengan ketinggian awal sama dan hambatan udara diabaikan, setelah 0,50 s keduanya turun sekitar 1,23 m; bola dengan kecepatan horizontal 6 m/s juga maju 3,00 m. [Foto stroboskop dan model OpenStax](https://openstax.org/books/university-physics-volume-1/pages/4-1-displacement-and-velocity-vectors).
-- **Beri kesempatan berpikir.** Urutkan prediksi → bukti → penjelasan; sinkronkan penjelasan lisan dan label, gunakan chapter, dan ajak penonton menjeda ketika soal membutuhkan lebih banyak waktu. [Prinsip segmentasi Mayer](https://www.cambridge.org/core/books/abs/multimedia-learning/segmenting-principle/37240877DDA0362355ADB39936027982).
+- **Real demonstration → model overlay → equation → transfer question.** Highlight one change per scene. Use a fixed camera, a known frame rate, and a scale in the plane of motion. Label slow motion and distinguish simulation time from playback time.
+- **One clock for every representation.** Calculate coordinates, arrows, graph markers, and the timer from the same time source. Use Motion for labels and transitions if useful. Do not add easing to physical coordinates unless the model predicts it. Check several frames by hand, one boundary condition, and one changed condition.
+- **Distinguish footage, simulation, and prediction.** Label each and state assumptions. If two balls start at the same height and air resistance is neglected, both fall about 1.23 m in 0.50 s; the ball with a horizontal velocity of 6 m/s also travels 3.00 m horizontally. See [OpenStax's strobe photograph and model](https://openstax.org/books/university-physics-volume-1/pages/4-1-displacement-and-velocity-vectors).
+- **Give viewers time to think.** Sequence prediction, evidence, and explanation. Align spoken explanations with labels, add chapters, and invite viewers to pause for harder questions. See the [Mayer segmenting principle](https://www.cambridge.org/core/books/abs/multimedia-learning/segmenting-principle/37240877DDA0362355ADB39936027982).
 
-### Referensi Modern Physics
+### Modern Physics references
 
-| Topik | Adegan yang disarankan | Referensi ilmiah |
+| Topic | Suggested scene | Scientific reference |
 | --- | --- | --- |
-| Efek fotolistrik | Ubah intensitas pada frekuensi tetap, lalu ubah frekuensi. Tampilkan arus dan energi maksimum sebagai besaran yang berbeda. | [OpenStax](https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect) · [PhET](https://phet.colorado.edu/oc/simulations/photoelectric-effect) |
-| Spektrum hidrogen | Garis spektrum ↔ selisih energi; panah diagram bukan orbit elektron. | [PhET: Models of the Hydrogen Atom](https://phet.colorado.edu/en/simulations/models-of-the-hydrogen-atom) |
-| Celah ganda kuantum | Titik detektor individual membentuk pola. Labeli titik hasil sampling sebagai simulasi; jangan gambar lintasan pasti elektron. | [Eksperimen elektron Bach dkk.](https://iopscience.iop.org/article/10.1088/1367-2630/15/3/033018) |
-| Radioaktivitas | Tampilkan cacah mentah, background, dan hasil koreksi; bandingkan sampel kecil dan besar dengan kurva harapan. Gunakan data sintetis yang transparan, bukan sumber radioaktif untuk video rumahan. | [OpenStax: Radioactive Decay](https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay) |
-| Relativitas khusus | Bandingkan dua kerangka pada jam cahaya dan labeli dua peristiwa yang sama. | [OpenStax: Time Dilation](https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation) |
+| Photoelectric effect | Change intensity at a fixed frequency, then change frequency. Distinguish current from maximum kinetic energy. | [OpenStax](https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect) · [PhET](https://phet.colorado.edu/oc/simulations/photoelectric-effect) |
+| Hydrogen spectrum | Connect spectral lines to energy differences. Arrows in the energy-level diagram do not represent electron orbits. | [PhET: Models of the Hydrogen Atom](https://phet.colorado.edu/en/simulations/models-of-the-hydrogen-atom) |
+| Quantum double slit | Show individual detector events building a pattern. Label sampled points as simulated and do not draw a definite electron path. | [Bach et al.'s electron experiment](https://iopscience.iop.org/article/10.1088/1367-2630/15/3/033018) |
+| Radioactivity | Show raw counts, background, and corrected results. Compare small and large samples against the expected curve. Use clearly labelled synthetic data rather than radioactive sources for home video production. | [OpenStax: Radioactive Decay](https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay) |
+| Special relativity | Compare two frames with a light clock and label the same two events in both. | [OpenStax: Time Dilation](https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation) |
 
-Referensi cara bercerita: [Veritasium: mulai dari eksperimen](https://www.youtube.com/watch?v=GzbKb59my3U); [MinutePhysics: diagram ruang-waktu](https://www.youtube.com/watch?v=hTxWAQGgeQw); [Cognito: grafik dan latihan waktu paruh](https://www.youtube.com/watch?v=wvgT52mwM3Y). Gunakan pola visual dan pedagoginya; gunakan gambar dan narasi orisinal sendiri.
+Storytelling references: [Veritasium: start with an experiment](https://www.youtube.com/watch?v=GzbKb59my3U), [MinutePhysics: spacetime diagrams](https://www.youtube.com/watch?v=hTxWAQGgeQw), and [Cognito: half-life graphs and practice](https://www.youtube.com/watch?v=wvgT52mwM3Y). Learn from their visual and teaching methods, and use our own diagrams and narration.
 
-### Manim dan perlengkapan produksi
+### Manim and production tools
 
-- [3b1b/manim](https://github.com/3b1b/manim) adalah mesin yang digunakan 3Blue1Brown. [Manim Community](https://github.com/ManimCommunity/manim/) adalah fork yang dipelihara komunitas. API dan contoh kode kedua varian tidak selalu dapat dipertukarkan. Untuk belajar dan membuat purwarupa baru, pilih Community Edition serta dokumentasi yang sesuai, sebagaimana [disarankan oleh 3Blue1Brown](https://www.3blue1brown.com/about/).
-- **Belum menjadi dependensi produksi.** Uji kandidat Manim dengan satu adegan pendek, misalnya menyorot background pada grafik peluruhan, kemudian bandingkan hasil rendernya dengan storyboard yang sama. Periksa persamaan, keterbacaan HP, durasi, dan kemampuan mengulang hasil. Jangan ganti alur 15 menit yang sudah berjalan hanya karena pustaka baru tersedia.
-- **Produksi tanpa Codex** sesuai pilihan pemilik. Python/Pillow, narasi lokal dan FFmpeg masih menjadi alur yang sudah berfungsi. Motion 15.0.2 dan Motion AI Kit 14.5.0 diuji terpisah di cloud: interpolasi Motion lulus, koneksi MCP belum diuji dan bukan syarat render. Jangan memasukkan konfigurasi pribadi atau kredensial ke repo.
+- [3b1b/manim](https://github.com/3b1b/manim) is the engine used by 3Blue1Brown. [Manim Community](https://github.com/ManimCommunity/manim/) is the community-maintained fork. Their APIs and examples are not always interchangeable. For learning and new prototypes, use Community Edition and its matching documentation, as [3Blue1Brown recommends](https://www.3blue1brown.com/about/).
+- **Optional for the core production workflow.** Test a short Manim scene first, such as highlighting the background rate on a decay graph, and compare it with the same storyboard. Check equations, phone readability, duration, and reproducibility. Keep the existing workflow when it already meets the lesson's needs. For a hands-on example, see the [YouTube Production Starter](../youtube-production/README.md).
+- **Production does not require Codex.** Python/Pillow, local narration, and FFmpeg are a working route. Motion 15.0.2 and Motion AI Kit 14.5.0 were tested separately in the cloud. Motion interpolation passed. The MCP connection was not tested and is not needed for rendering. Keep personal configuration and credentials out of the repository.

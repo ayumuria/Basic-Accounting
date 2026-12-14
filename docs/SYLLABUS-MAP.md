@@ -1,6 +1,6 @@
 # Physics Ecosystem | Syllabus Map
 
-This is an original production map for books and videos, not an official syllabus transcription or a certified learning-outcome crosswalk. Use the official source for exact scope, wording, level, and examination year. Cambridge, IB and CSCA entries are in English; Kurikulum Indonesia and OSN entries are in Bahasa Indonesia.
+This is an original production map for books and videos, not an official syllabus transcript or a certified learning-outcome crosswalk. Check the official source for the exact scope, wording, level, and examination year. Guidance is in English; Indonesian curriculum and competition topic names and local-language learning entries remain in Bahasa Indonesia.
 
 Source registry: [Syllabus References](SYLLABUS-REFERENCES.md). Checklist marks are personal progress stored in Creator Studio, not in this file.
 
@@ -327,7 +327,7 @@ Practical preparation is a set of original teaching activities. Check the assess
 <a id="id-cp-ipa"></a>
 ## Kurikulum Indonesia · CP IPA SMP (Fase D)
 
-[Sumber resmi](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/8.%20Final%20Panduan%20Mata%20Pelajaran%20IPA_16_OKT_2025_revisi%204.pdf#page=11)
+[Official source](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/8.%20Final%20Panduan%20Mata%20Pelajaran%20IPA_16_OKT_2025_revisi%204.pdf#page=11)
 
 ### 1. Keterampilan ilmiah
 
@@ -363,23 +363,23 @@ Practical preparation is a set of original teaching activities. Check the assess
 ### 6. Praktikum IPA terpadu · Fase D dan IPA Fase E
 
 1. Ukur massa, volume, dan massa jenis
-   - **Aktivitas:** Bandingkan cara mengukur volume benda beraturan dan benda kecil tak beraturan.
-   - **Bukti:** Catat hasil bersatuan dan jelaskan keterbatasan satu metode.
+   - **Activity:** Compare ways to measure the volume of a regular object and a small irregular object.
+   - **Evidence:** Record measurements with units and explain a limitation of one method.
 2. Selidiki pengaruh gaya pada gerak
-   - **Aktivitas:** Uji gerak mobil mainan dengan mengubah kemiringan lintasan secara terkontrol.
-   - **Bukti:** Sajikan hasil berulang dan jelaskan hubungan variabel.
+   - **Activity:** Test a toy car on a track while changing its incline under controlled conditions.
+   - **Evidence:** Report repeated measurements and explain how the variables are related.
 3. Amati perpindahan kalor
-   - **Aktivitas:** Bandingkan penurunan suhu air hangat pada dua wadah yang aman atau tafsirkan data latihan.
-   - **Bukti:** Buat grafik dan jelaskan syarat perbandingan yang adil.
+   - **Activity:** Compare how warm water cools in two safe containers, or interpret practice data.
+   - **Evidence:** Plot the results and explain what makes the comparison fair.
 4. Uji rangkaian dan sifat cahaya
-   - **Aktivitas:** Amati rangkaian baterai rendah tegangan atau bayangan cermin datar.
-   - **Bukti:** Buat skema berlabel, laporkan pengamatan, dan bedakan fakta dari dugaan.
+   - **Activity:** Observe a low-voltage battery circuit or an image in a plane mirror.
+   - **Evidence:** Draw a labelled diagram, report observations, and distinguish evidence from inference.
 
 
 <a id="id-cp-fisika"></a>
 ## Kurikulum Indonesia 2025 · Fisika Fase F (SMA/MA)
 
-[Sumber resmi](https://repositori.kemendikdasmen.go.id/33601/)
+[Official source](https://repositori.kemendikdasmen.go.id/33601/)
 
 ### 1. Keterampilan proses
 
@@ -427,26 +427,26 @@ Practical preparation is a set of original teaching activities. Check the assess
 ### 6. Proyek dan praktikum · Fisika Fase F 2025
 
 1. Gerak, gaya dan kesetimbangan
-   - **Aktivitas:** Ambil data gerak atau uji keseimbangan penggaris dengan beban kecil.
-   - **Bukti:** Bandingkan prediksi model dengan grafik atau pengukuran.
+   - **Activity:** Collect motion data or balance a ruler using small weights.
+   - **Evidence:** Compare the model's prediction against a graph or measurements.
 2. Prinsip fluida dalam sebuah karya
-   - **Aktivitas:** Rancang model apung sederhana, uji dengan variasi beban, lalu perbaiki hasilnya.
-   - **Bukti:** Dokumentasikan kriteria fungsi, data uji dan alasan perbaikan.
+   - **Activity:** Make a simple floating model, test it with different loads, and improve the design.
+   - **Evidence:** Record the design criteria, test data, and reasons for the improvement.
 3. Kalor, perubahan iklim, dan evaluasi bukti
-   - **Aktivitas:** Bandingkan data pendinginan atau model keseimbangan energi dengan data yang disediakan.
-   - **Bukti:** Jelaskan apa yang didukung bukti dan batas analogi terhadap iklim.
+   - **Activity:** Compare cooling data, or compare an energy-balance model with supplied data.
+   - **Evidence:** Explain what the evidence supports and where the climate analogy breaks down.
 4. Gelombang dan resonansi
-   - **Aktivitas:** Uji pola gelombang menggunakan tali atau simulasi dan ubah satu variabel.
-   - **Bukti:** Hubungkan pola dengan frekuensi dan panjang gelombang.
+   - **Activity:** Test wave patterns using a rope or a simulation and vary one factor.
+   - **Evidence:** Relate the pattern to frequency and wavelength.
 5. Listrik, induksi, dan sistem digital
-   - **Aktivitas:** Uji rangkaian tegangan rendah, data induksi, atau tabel kebenaran sistem sederhana.
-   - **Bukti:** Jelaskan masukan, keluaran, kecocokan model dan batas pengujian.
+   - **Activity:** Test a low-voltage circuit, interpret induction data, or use a truth table for a simple system.
+   - **Evidence:** Describe inputs, outputs, how well the model fits, and the limits of the test.
 
 
 <a id="id-k13-fisika-2018"></a>
 ## K13 · KI/KD Fisika SMA/MA (2018, historis)
 
-[Sumber resmi](https://peraturan.go.id/id/permendikbud-no-37-tahun-2018)
+[Official source](https://peraturan.go.id/id/permendikbud-no-37-tahun-2018)
 
 ### 1. Kelas X
 
@@ -472,20 +472,20 @@ Practical preparation is a set of original teaching activities. Check the assess
 ### 4. Praktikum menurut KD keterampilan · rujukan K13
 
 1. Kelas X: gerak dan pengukuran
-   - **Aktivitas:** Ambil data posisi terhadap waktu atau waktu tempuh benda pada lintasan pendek.
-   - **Bukti:** Sajikan data dalam tabel/grafik dan pilih model yang sesuai.
+   - **Activity:** Collect position–time data or travel times over a short track.
+   - **Evidence:** Present the data in a table or graph and select a suitable model.
 2. Kelas XI: fluida, kalor atau gelombang
-   - **Aktivitas:** Gunakan model benda terapung, data kalor, atau gelombang pada tali.
-   - **Bukti:** Jelaskan variabel, laporan hasil dan penerapan dengan merujuk KD yang dipilih.
+   - **Activity:** Use a floating-object model, heat-transfer data, or waves on a rope.
+   - **Evidence:** Explain the variables, report the results, and connect the application to the selected KD.
 3. Kelas XII: rangkaian, induksi atau data fisika modern
-   - **Aktivitas:** Uji baterai dan resistor, atau tafsirkan data asli/simulasi induksi atau kuantum.
-   - **Bukti:** Dokumentasikan prosedur/data dan berikan kesimpulan yang sesuai bukti.
+   - **Activity:** Test a battery and resistor, or interpret original or simulated induction or quantum data.
+   - **Evidence:** Document the procedure and data and draw a conclusion supported by them.
 
 
 <a id="id-tka-fisika"></a>
 ## TKA Fisika SMA/MA/Sederajat
 
-[Sumber resmi](https://pusmendik.kemendikdasmen.go.id/tka/page/download_file/421264_44#page=33)
+[Official source](https://pusmendik.kemendikdasmen.go.id/tka/page/download_file/421264_44#page=33)
 
 ### 1. Kinematika
 
@@ -537,20 +537,20 @@ Practical preparation is a set of original teaching activities. Check the assess
 ### 7. Keterampilan proses · stimulus pada tes tertulis
 
 1. Baca alat ukur dan laporkan angka penting
-   - **Aktivitas:** Gunakan gambar skala jangka sorong, mikrometer atau neraca dari contoh orisinal.
-   - **Bukti:** Pilih hasil ukur yang sesuai alat, skala dan aturan angka penting.
+   - **Activity:** Use original scale drawings of callipers, a micrometer, or a balance.
+   - **Evidence:** Select a reading that fits the instrument, scale, and significant-figures rules.
 2. Tafsirkan data pengukuran dan grafik
-   - **Aktivitas:** Gunakan grafik gerak, data kalor atau pengamatan fluida dari stimulus buatan sendiri.
-   - **Bukti:** Hubungkan kemiringan atau pola dengan besaran yang relevan.
+   - **Activity:** Use a motion graph, heat-transfer data, or fluid observations in an original prompt.
+   - **Evidence:** Connect the gradient or pattern to the relevant physical quantity.
 3. Telaah diagram dan kesimpulan eksperimen
-   - **Aktivitas:** Gunakan skema rangkaian DC, grafik data atau teks penyelidikan untuk menilai klaim.
-   - **Bukti:** Tentukan kontrol atau keterbatasan, tanpa menganggap ada ujian praktik langsung.
+   - **Activity:** Evaluate a claim using a DC circuit diagram, graph, or written account of an investigation.
+   - **Evidence:** Identify a control or a limitation. Do not assume there is a live practical exam.
 
 
 <a id="osn-smp-ipa-2026"></a>
 ## OSN 2026 · IPA SMP/MTs/Sederajat
 
-[Sumber resmi](https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/smp/olimpiade-sains-nasional-2026-2026-smp)
+[Official source](https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/smp/olimpiade-sains-nasional-2026-2026-smp)
 
 ### 1. Pengukuran dan penyelidikan
 
@@ -591,20 +591,20 @@ Practical preparation is a set of original teaching activities. Check the assess
 ### 7. Praktikum pembinaan · bedakan OSN-K dan final nasional
 
 1. Massa jenis dan gaya apung
-   - **Aktivitas:** Pilih alat ukur, bandingkan beberapa benda aman yang mengapung atau tenggelam, dan dokumentasikan datanya.
-   - **Bukti:** Pertahankan kesimpulan menggunakan massa jenis dan bukti terukur.
+   - **Activity:** Select instruments, compare several safe objects that float or sink, and record the data.
+   - **Evidence:** Defend the conclusion using density and measured evidence.
 2. Konversi energi pada sistem sederhana
-   - **Aktivitas:** Uji perpindahan kalor atau rangkaian baterai rendah tegangan dengan satu perubahan terkontrol.
-   - **Bukti:** Susun grafik atau tabel dan ajukan perbaikan yang bisa diuji.
+   - **Activity:** Test heat transfer or a low-voltage battery circuit with one controlled change.
+   - **Evidence:** Present a graph or table and propose a testable improvement.
 3. Penyelidikan IPA terpadu
-   - **Aktivitas:** Rancang satu uji aman yang menghubungkan pengamatan fisika dengan konteks IPA lain.
-   - **Bukti:** Catat kontrol, prosedur, data dan penalaran; ini latihan final, bukan format resmi OSN-K.
+   - **Activity:** Design a safe test connecting a physics observation to another science context.
+   - **Evidence:** Record controls, procedure, data, and reasoning. This is final-round practice, not the official OSN-K format.
 
 
 <a id="osn-sma-fisika-2026"></a>
 ## OSK/OSN 2026 · Fisika SMA
 
-[Sumber resmi](https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Adendum%20Panduan%20OSN%202026%20Jenjang%20DIKMEN.pdf#page=61)
+[Official source](https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Adendum%20Panduan%20OSN%202026%20Jenjang%20DIKMEN.pdf#page=61)
 
 ### 1. Dasar pemecahan masalah
 
@@ -646,11 +646,11 @@ Practical preparation is a set of original teaching activities. Check the assess
 ### 7. Praktikum pembinaan · persiapan final nasional
 
 1. Mekanika dan penentuan parameter
-   - **Aktivitas:** Gunakan sistem mekanik yang aman untuk menentukan konstanta dari hubungan yang dapat dilinierkan.
-   - **Bukti:** Verifikasi model dari grafik dan laporkan parameter beserta ketidakpastian.
+   - **Activity:** Use a safe mechanical system to estimate a constant from a relationship that can be linearised.
+   - **Evidence:** Check the model against the graph and report the parameter with an uncertainty.
 2. Listrik dan magnet atau optika
-   - **Aktivitas:** Gunakan rangkaian tegangan rendah, optik nonlaser, atau data yang disediakan untuk menguji hubungan.
-   - **Bukti:** Tentukan variabel kontrol, analisis galat, dan bandingkan dua model yang masuk akal.
+   - **Activity:** Use a low-voltage circuit, non-laser optics, or supplied data to test a relationship.
+   - **Evidence:** Identify a controlled variable, analyse errors, and compare two plausible models.
 3. Fisika modern: evaluasi data
-   - **Aktivitas:** Gunakan data pengukuran yang disediakan atau simulasi yang diberi label, tanpa radiasi atau tegangan tinggi.
-   - **Bukti:** Tentukan parameter dan batas kesimpulan; fisika modern dicatat untuk jalur praktikum, bukan daftar teori OSN-K.
+   - **Activity:** Use supplied measurements or a labelled simulation, without radiation or high voltage.
+   - **Evidence:** Estimate the parameter and state the limits of the conclusion. Modern physics is listed for the practical route here, not the OSN-K theory list.

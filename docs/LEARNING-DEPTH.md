@@ -89,84 +89,84 @@ This is a written multiple-choice exam. Use demos, simulations and original data
 
 ## Kurikulum Indonesia · CP IPA SMP (Fase D)
 
-[Sumber resmi](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf#page=157) · Kata kerja kompetensi dan latihan; bukan glosarium perintah ujian.
+[Official source](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf#page=157) · Competency and practice verbs, not an exam command-word glossary.
 
-Kata kerja untuk capaian IPA dan keterampilan proses. Contoh perintah di bawah bukan glosarium ujian.
+Use the Indonesian verbs below to plan IPA learning outcomes and process-skills practice; they are not an exam glossary.
 
-IPA Fase D bersifat terpadu; gunakan praktikum aman dan sederhana. Tentukan apakah video berfokus pada fisika atau keterkaitannya dengan cabang IPA lain.
+IPA Fase D is integrated science. Choose safe, simple practical work. Decide whether the lesson focuses on physics or how it connects to another area of science.
 
-| Kedalaman | Kata kerja soal / latihan | Konsep inti | Praktikum | Bukti pemahaman |
-| --- | --- | --- | --- | --- |
-| Dasar | Amati, Identifikasi | Kenali ciri fenomena, fungsi alat, dan besaran yang diamati. | Amati suhu atau gerak dari situasi aman; gunakan tabel sederhana. | Sebutkan apa yang berubah dan bedakan pengamatan dari dugaan. |
-| Menengah | Bandingkan, Jelaskan | Hubungkan perubahan dengan model IPA yang relevan. | Buat uji adil sederhana dan bandingkan dua hasil dengan tabel atau grafik. | Pakai data untuk menjelaskan perbedaan, bukan sekadar menyebutkan hasil. |
-| Lanjut | Evaluasi, Rancang | Nilai alasan yang berbeda dan pilih simpulan yang cocok dengan data. | Usulkan uji lanjutan aman dan tentukan satu variabel yang dikendalikan. | Sampaikan kesimpulan, satu keterbatasan dan cara mengeceknya. |
+| Depth | Task or practice verbs (ID) | Core concepts | Practical work | Evidence of understanding |
+| Depth | Task or practice verbs (ID) | Core concepts | Practical work | Evidence of understanding |
+| Basic | Amati, Identifikasi | Recognise features of the phenomenon, what the equipment does, and which quantity to observe. | Observe temperature or motion in a safe setting and use a simple table. | State what changed and distinguish observation from inference. |
+| Intermediate | Bandingkan, Jelaskan | Connect the change to a relevant science model. | Run a simple fair test and compare two outcomes using a table or graph. | Use data to explain a difference rather than simply describing the result. |
+| Advanced | Evaluasi, Rancang | Evaluate different explanations and choose a conclusion that fits the data. | Propose a safe follow-up and identify one controlled variable. | State a conclusion, one limitation, and how you would check it. |
 
 ## Kurikulum Indonesia 2025 · Fisika Fase F (SMA/MA)
 
-[Sumber resmi](https://repositori.kemendikdasmen.go.id/33601/) · Kata kerja kompetensi dan latihan; bukan glosarium perintah ujian.
+[Official source](https://repositori.kemendikdasmen.go.id/33601/) · Competency and practice verbs, not an exam command-word glossary.
 
-Panduan BSKAP 2025 menerjemahkan CP Fase F ke pembelajaran kelas XI–XII. Baca pemahaman fisika dan keterampilan proses bersama-sama. Kata kerja di bawah ini untuk perencanaan/latihan, bukan glosarium ujian atau ATP yang wajib.
+The 2025 BSKAP guide turns CP Fase F into classroom guidance for Kelas XI–XII. Read the physics understanding and process-skills sections together. These verbs support planning and practice; they are not an exam glossary or a required ATP.
 
-Susun kegiatan memahami, mengaplikasi, dan merefleksi. Mulai dari pertanyaan kontekstual, lakukan pengukuran atau gunakan data, lalu nilai kekuatan kesimpulan. Fase E tetap di jalur IPA; TKA dan OSN tetap terpisah.
+Plan activities that move from understanding to application and reflection. Start with a question in context, take measurements or use data, then assess how strongly the evidence supports the conclusion. Fase E remains in IPA. Keep TKA and OSN separate.
 
-| Kedalaman | Kata kerja soal / latihan | Konsep inti | Praktikum | Bukti pemahaman |
+| Depth | Task or practice verbs (ID) | Core concepts | Practical work | Evidence of understanding |
 | --- | --- | --- | --- | --- |
-| Dasar | Identifikasi, Jelaskan | Besaran, satuan, hubungan dasar, dan contoh sehari-hari. | Amati gerak sederhana dan catat posisi serta waktu dengan satuan. | Jelaskan besaran yang diukur dan satu pola yang terlihat. |
-| Menengah | Terapkan, Analisis | Pilih model, gunakan persamaan, dan tafsirkan grafik atau data baru. | Uji perubahan satu variabel menggunakan bandul, simulasi, atau rangkaian tegangan rendah. | Hubungkan hasil hitung atau grafik ke mekanisme fisika, bukan sekadar angka. |
-| Lanjut | Evaluasi, Rancang | Bandingkan model, periksa asumsi, dan pertimbangkan penerapan nyata. | Rancang penyelidikan dengan variabel, ulangan, dan cara mengecek ketidakpastian. | Pertahankan keputusan berdasarkan bukti dan usulkan perbaikan yang bisa diuji. |
+| Basic | Identifikasi, Jelaskan | Quantities, units, basic relationships, and everyday examples. | Observe simple motion and record position and time with units. | Explain what was measured and identify one pattern. |
+| Intermediate | Terapkan, Analisis | Choose a model, use an equation, and interpret a graph or new data. | Vary one factor in a pendulum, simulation, or low-voltage circuit. | Explain the physical mechanism behind the calculation or graph. |
+| Advanced | Evaluasi, Rancang | Compare models, check assumptions, and consider real applications. | Design an investigation with variables, repeated trials, and a way to check uncertainty. | Defend a decision with evidence and suggest a testable improvement. |
 
 ## K13 · KI/KD Fisika SMA/MA (2018, historis)
 
-[Sumber resmi](https://peraturan.go.id/id/permendikbud-no-37-tahun-2018) · Kata kerja kompetensi dan latihan; bukan glosarium perintah ujian.
+[Official source](https://peraturan.go.id/id/permendikbud-no-37-tahun-2018) · Competency and practice verbs, not an exam command-word glossary.
 
-Kata kerja pada kompetensi dasar atau tugas pembelajaran. Tidak diklaim sebagai daftar resmi perintah ujian.
+These verbs are used in basic competencies or learning tasks. They are not presented as official examination command words.
 
-Rujukan historis K13. Sesuaikan kelas X, XI, atau XII dan cek KD pengetahuan serta keterampilan yang dipilih.
+Use K13 as a historical reference. Match the task to Kelas X, XI, or XII and check the chosen knowledge and skills KD.
 
-| Kedalaman | Kata kerja soal / latihan | Konsep inti | Praktikum | Bukti pemahaman |
+| Depth | Task or practice verbs (ID) | Core concepts | Practical work | Evidence of understanding |
 | --- | --- | --- | --- | --- |
-| Dasar | Identifikasi, Jelaskan | Kenali prinsip, variabel dan satuan sesuai kelas/KD. | Demonstrasikan pembacaan alat ukur atau pengamatan fenomena sederhana. | Laporkan pengamatan, unit, dan arti besaran dalam konteks. |
-| Menengah | Terapkan, Analisis | Gunakan model dan grafik untuk penyelesaian yang sesuai KD. | Uji satu hubungan, misalnya beban dan pertambahan panjang dalam batas aman. | Sajikan tabel, grafik, dan penjelasan hubungan yang didukung hasil. |
-| Lanjut | Evaluasi, Sajikan | Bandingkan hasil dengan model dan pertimbangkan penerapan serta keterbatasan. | Perbaiki prosedur dan presentasikan kesimpulan dengan satu bukti kuantitatif. | Pertanggungjawabkan pilihan metode dan nyatakan kapan simpulan berlaku. |
+| Basic | Identifikasi, Jelaskan | Recognise the principle, variables, and units relevant to the chosen class and KD. | Demonstrate a scale reading or observe a simple phenomenon. | Report the observation, units, and meaning of the quantity in context. |
+| Intermediate | Terapkan, Analisis | Apply a model and graph to solve a problem aligned with the KD. | Test one relationship, such as load and extension, within safe limits. | Present the table, graph, and explanation supported by the results. |
+| Advanced | Evaluasi, Sajikan | Compare results with a model and consider its applications and limitations. | Improve the procedure and present a conclusion supported by one piece of quantitative evidence. | Justify the method and state when the conclusion applies. |
 
 ## TKA Fisika SMA/MA/Sederajat
 
-[Sumber resmi](https://pusmendik.kemendikdasmen.go.id/tka/page/download_file/421264_44#page=33) · Kata kerja kompetensi dan latihan; bukan glosarium perintah ujian.
+[Official source](https://pusmendik.kemendikdasmen.go.id/tka/page/download_file/421264_44#page=33) · Competency and practice verbs, not an exam command-word glossary.
 
-Kerangka TKA membedakan pemahaman, penerapan, serta analisis dan evaluasi. Pemetaan Bloom dan kata kerja berikut adalah pilihan latihan Creator Studio; 'Rancang' bukan nama level resmi TKA.
+The TKA framework distinguishes understanding, application, and analysis and evaluation. The Bloom mapping and verbs below are Creator Studio practice choices. *Rancang* is not an official TKA level.
 
-Latihan proses sains: prediksi, pemilihan alat dan variabel, serta analisis tabel atau grafik. Gunakan data latihan atau demonstrasi aman; ini bukan klaim bahwa TKA mewajibkan ujian praktikum langsung.
+Practise prediction, selection of instruments and variables, and interpretation of data tables or graphs. Use practice data or safe demonstrations. Do not present this as a requirement for an in-person TKA practical examination.
 
-| Kedalaman | Kata kerja soal / latihan | Konsep inti | Praktikum | Bukti pemahaman |
+| Depth | Task or practice verbs (ID) | Core concepts | Practical work | Evidence of understanding |
 | --- | --- | --- | --- | --- |
-| Dasar | Identifikasi, Jelaskan, Nyatakan | Kenali besaran, satuan, alat dan prinsip yang berlaku pada contoh sederhana. | Baca satu skala alat ukur atau amati satu perubahan yang dapat diukur. | Sebut besaran dan satuan dengan benar serta jelaskan maknanya. |
-| Menengah | Terapkan, Hitung, Bandingkan, Analisis | Pilih hubungan fisika yang tepat dan gunakan data, grafik, tabel atau skema dalam situasi kontekstual. | Gunakan tabel hasil pengukuran, grafik gerak, atau data rangkaian DC tegangan rendah. | Tunjukkan alasan memilih hubungan, langkah, hasil, dan satuan yang relevan. |
-| Lanjut | Telaah, Evaluasi, Rancang | Uji klaim dengan bukti, jelaskan asumsi dan nilai batas kesimpulan. | Bandingkan dua metode atau rancang pengukuran sederhana dengan variabel kontrol; ini pengayaan belajar. | Hubungkan kesimpulan dengan data, jelaskan keterbatasan, dan ajukan perbaikan yang dapat diuji. |
+| Basic | Identifikasi, Jelaskan, Nyatakan | Recognise quantities, units, instruments, and the governing principle in a simple case. | Read one instrument scale or observe one measurable change. | Identify the quantity and unit and explain what the value means. |
+| Intermediate | Terapkan, Hitung, Bandingkan, Analisis | Select a relevant physics relationship and use data, graphs, tables, or schematics in context. | Use measurement data, motion graphs, or low-voltage DC circuit data. | Explain why the relationship applies and show the steps, result, and units. |
+| Advanced | Telaah, Evaluasi, Rancang | Test a claim against evidence, explain assumptions, and evaluate the limits of the conclusion. | For enrichment, compare two methods or plan a simple measurement with a control. | Link the conclusion to the data, explain limitations, and suggest a testable improvement. |
 
 ## OSN 2026 · IPA SMP/MTs/Sederajat
 
-[Sumber resmi](https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Adendum%20Panduan%20OSN%20SMP%20Sederajat%202026%20ii.pdf) · Kata kerja latihan; bukan glosarium perintah ujian resmi.
+[Official source](https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Adendum%20Panduan%20OSN%20SMP%20Sederajat%202026%20ii.pdf) · Practice verbs, not official exam command words.
 
-Kata kerja latihan buatan. Tidak mengklaim ada glosarium perintah resmi untuk semua tahap OSN IPA.
+These are practice verbs. They are not presented as an official glossary for every OSN IPA stage.
 
-Revisi III 2026 membedakan tes OSN-K dan praktikum final nasional. Gunakan panduan terbaru per tahap; latihan dalam peta ini bukan simulasi resmi format atau durasi lomba.
+The 2026 Revision III distinguishes the OSN-K test from the national-final practical. Check current guidance for the relevant stage. These exercises do not reproduce an official competition format or duration.
 
-| Kedalaman | Kata kerja soal / latihan | Konsep inti | Praktikum | Bukti pemahaman |
+| Depth | Task or practice verbs (ID) | Core concepts | Practical work | Evidence of understanding |
 | --- | --- | --- | --- | --- |
-| Dasar | Identifikasi, Uraikan | Besaran, satuan, variabel dan fenomena IPA yang relevan. | Gunakan data pengukuran pendek untuk latihan membaca alat atau tabel. | Identifikasi bahan informasi yang diperlukan dan nyatakan satuan. |
-| Menengah | Hitung, Bandingkan | Gabungkan konsep IPA dan singkirkan informasi yang tidak relevan. | Bandingkan dua kondisi percobaan dan tafsirkan data yang diberikan. | Tunjukkan argumen atau perhitungan dan jelaskan pilihan model. |
-| Lanjut | Simpulkan, Rancang | Uji asumsi soal terpadu dan cari kasus yang menyangkal jawaban awal. | Usulkan uji sederhana dengan variabel kontrol atau perbaiki kesimpulan dari data yang tidak lengkap. | Nyatakan simpulan bersyarat, bukti, dan uji lanjutan. |
+| Basic | Identifikasi, Uraikan | Recognise relevant quantities, units, variables, and science phenomena. | Practise reading instruments or tables with a short measurement dataset. | Identify the information needed and state its units. |
+| Intermediate | Hitung, Bandingkan | Combine science concepts and discard irrelevant information. | Compare two experimental conditions and interpret the data. | Show the calculation or argument and justify the chosen model. |
+| Advanced | Simpulkan, Rancang | Test assumptions and look for a case that contradicts the initial answer. | Propose a simple test with a control, or revise a conclusion based on incomplete data. | State a conditional conclusion, supporting evidence, and a follow-up test. |
 
 ## OSK/OSN 2026 · Fisika SMA
 
-[Sumber resmi](https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Adendum%20Panduan%20OSN%202026%20Jenjang%20DIKMEN.pdf#page=61) · Kata kerja latihan; bukan glosarium perintah ujian resmi.
+[Official source](https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Adendum%20Panduan%20OSN%202026%20Jenjang%20DIKMEN.pdf#page=61) · Practice verbs, not official exam command words.
 
-Kata kerja latihan buatan, bukan glosarium resmi OSN-K/OSN. Cek tahapan sebelum menentukan bentuk latihan.
+These are practice verbs, not an official OSN-K/OSN glossary. Check the stage before choosing an exercise format.
 
-Pada adendum 2026, OSN-K Fisika berbentuk isian singkat; final nasional memiliki teori dan praktikum. Fisika modern tercantum pada cakupan praktikum, bukan daftar teori. Cek tahap sebelum memilih latihan.
+The 2026 addendum describes OSN-K Physics as a short-answer test and the national final as theory plus practical work. Modern physics is listed under the practical scope, not theory. Select practice that matches the relevant stage.
 
-| Kedalaman | Kata kerja soal / latihan | Konsep inti | Praktikum | Bukti pemahaman |
+| Depth | Task or practice verbs (ID) | Core concepts | Practical work | Evidence of understanding |
 | --- | --- | --- | --- | --- |
-| Dasar | Nyatakan, Gambarkan | Dasar pemodelan: satuan, dimensi, vektor, dan diagram gaya. | Baca data posisi/waktu dan buat sketsa sistem atau alat yang aman. | Tentukan sistem dan asumsi awal sebelum memasukkan angka. |
-| Menengah | Turunkan, Analisis | Gabungkan hukum konservasi, persamaan gerak, atau rangkaian pada soal baru. | Linearkan data praktikum agar parameter fisika bisa diperoleh dari grafik. | Tunjukkan penurunan, cek dimensi, dan uji hasil pada kondisi batas. |
-| Lanjut | Justifikasi, Evaluasi | Pilih dan pertahankan model ketika ada beberapa solusi atau data bising. | Bandingkan desain eksperimen, evaluasi galat, dan usulkan pengukuran yang membedakan model. | Nyatakan batas kesimpulan dan jelaskan bagaimana eksperimen berikutnya bisa mengujinya. |
+| Basic | Nyatakan, Gambarkan | Basic modelling: units, dimensions, vectors, and force diagrams. | Read position and time data and sketch the system or safe equipment. | Define the system and assumptions before substituting numbers. |
+| Intermediate | Turunkan, Analisis | Combine conservation laws, equations of motion, or circuits in a new problem. | Linearise practical data to extract a physical parameter from a graph. | Show the derivation, check dimensions, and test a limiting case. |
+| Advanced | Justifikasi, Evaluasi | Choose and defend a model when several solutions are possible or the data are noisy. | Compare experimental designs, evaluate errors, and propose a measurement that distinguishes the models. | State the limits of the conclusion and how a follow-up experiment could test it. |

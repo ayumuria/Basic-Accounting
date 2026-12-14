@@ -1,40 +1,40 @@
 # Video Production | Audio, Slides, and Timing
 
-**Catatan riset dan keputusan desain · 10 Desember 2026**  
-**Status:** Creator Studio sudah membuat brief, outline bertimestamp, draf teks narasi, serta worksheet dan kunci terpisah. Aplikasi belum menghasilkan audio, merender MP4, atau mengunggah ke YouTube.
+**Research notes and design decisions · 10 December 2026**  
+**Status:** Creator Studio creates the brief, timestamped outline, draft narration, and separate worksheet and answer key. The app does not yet generate audio, render MP4 files, or upload to YouTube.
 
-## Apa yang diketahui dari vidIQ
+## What vidIQ documents
 
-[Dokumentasi resmi vidIQ](https://vidiq.com/agent-skills/) menunjukkan alat yang terpisah untuk membuat voiceover (`vidiq_voiceover_generate`), membuat klip dari prompt (`vidiq_generate_video`), dan merakit gambar atau klip, narasi, musik, dan teks (`vidiq_compose`). Alat narasi mendukung alur per baris atau adegan. Alat komposisi menerima durasi adegan dan menyatukan media; panjang video dan panjang audio harus diperiksa agar kalimat terakhir tidak terpotong.
+[Official vidIQ documentation](https://vidiq.com/agent-skills/) lists separate tools for voiceovers (`vidiq_voiceover_generate`), clips from prompts (`vidiq_generate_video`), and combining images or clips with narration, music, and text (`vidiq_compose`). Narration can be prepared by line or scene. Composition takes scene durations and combines media. Check the video and audio lengths so the final sentence is not cut off.
 
-**Yang belum terverifikasi:** mesin text-to-speech, library render internal, dan algoritma penyelarasan yang dipakai vidIQ. Nama alat atau rekomendasi produk di blog bukan bukti bahwa vidIQ memakai ElevenLabs, FFmpeg, atau library lain di balik layar.
+**Not verified:** vidIQ's text-to-speech engine, internal rendering library, and alignment algorithm. A tool name or product recommendation in a blog does not show that vidIQ uses ElevenLabs, FFmpeg, or any other library internally.
 
-## Keputusan untuk Physics Ecosystem
+## Production decisions for Physics Ecosystem
 
-**Audio menjadi patokan waktu.** Satu bagian silabus menjadi satu tujuan belajar. Buku menyediakan penjelasan dan contoh, [peta silabus](SYLLABUS-MAP.md) menjaga cakupan, dan hasil narasi menentukan kapan visual tampil. Untuk video fisika 5–15 menit, utamakan diagram dan render lokal yang bisa ditinjau ulang. Gunakan klip generatif hanya jika ada kebutuhan visual spesifik, bukan sebagai pengganti diagram yang harus akurat.
+**Use the audio as the timing reference.** Start with one learning goal from a syllabus section. Use the book for explanations and examples, check scope against the [syllabus map](SYLLABUS-MAP.md), and time the visuals to the narration. For 5–15 minute physics lessons, prefer accurate diagrams and local renders you can review. Use generative clips only for a specific visual need, not as a substitute for a diagram that must be precise.
 
-| Tahap | Pilihan awal | Hasil |
+| Stage | Starting point | Output |
 | --- | --- | --- |
-| Brief dan naskah | Creator Studio (Rust), review konsep oleh guru | Satu tujuan, naskah per adegan, latihan, dan storyboard |
-| Narasi | Rekaman pemilik atau model suara yang disetujui | Satu berkas audio per adegan; jangan buat klon baru atau keluarkan biaya tanpa izin |
-| Penentuan waktu | [ffprobe](https://ffmpeg.org/ffprobe.html) untuk durasi berkas; [forced alignment](https://elevenlabs.io/docs/overview/capabilities/forced-alignment) opsional jika perlu waktu per kata | Waktu mulai/akhir, jeda, isyarat visual, dan subtitle SRT/VTT. Durasi audio per adegan bukan timestamp kata |
-| Visual | SVG/Canvas dengan aset lokal; foto atau demo nyata jika membantu | Diagram, label, rumus, panah, grafik, dan animasi original yang mengikuti isyarat waktu |
-| Perakitan dan QA | [FFmpeg](https://ffmpeg.org/documentation.html) untuk render dan mix; ffprobe untuk verifikasi | MP4 pratinjau, subtitle terpisah, dan durasi akhir. Turunkan musik saat narasi berjalan; jangan menutup suara atau menghapus jeda latihan |
-| Publikasi | Physics Ecosystem saja; persetujuan atas versi final | Periksa video, judul, deskripsi, kanal, dan visibilitas yang disetujui sebelum mengirim; verifikasi URL setelah tayang |
+| Brief and script | Creator Studio (Rust), with a teacher checking the physics | One goal, a scene-by-scene script, an exercise, and a storyboard |
+| Narration | The owner's recording or an approved voice model | One audio file per scene. Do not create a new voice clone or incur costs without approval. |
+| Timing | [ffprobe](https://ffmpeg.org/ffprobe.html) for file duration; optional [forced alignment](https://elevenlabs.io/docs/overview/capabilities/forced-alignment) for word-level timing | Start and end times, pauses, visual cues, and SRT/VTT subtitles. Scene audio duration does not provide word timestamps. |
+| Visuals | SVG/Canvas with local assets; real photos or demonstrations where useful | Original diagrams, labels, equations, arrows, graphs, and animations aligned to cues |
+| Assembly and QA | [FFmpeg](https://ffmpeg.org/documentation.html) for rendering and mixing; ffprobe for verification | A preview MP4, separate subtitles, and final duration. Lower the music under narration and preserve practice pauses. |
+| Publishing | Physics Ecosystem only, with approval of the final version | Check the approved video, title, description, channel, and visibility before sending. Verify the URL after publication. |
 
-## Dari tujuan belajar ke naskah dan latihan
+## From the learning goal to a script and exercise
 
-Gunakan [alur Creator Studio](CREATOR-AGENTS.md#draf-narasi-dan-worksheet-dari-silabus) untuk memilih silabus, proses Bloom, dan kata kerja. Ambil contoh orisinal dari pelajaran, cocokkan dengan Learning Goal, lalu siapkan visual pendukung dan satu latihan. Saat cek akhir, pastikan contoh yang dijelaskan dan latihan menguji tujuan yang sama tanpa membocorkan jawaban sebelum jeda. Unduh worksheet siswa dan kunci guru secara terpisah. Jangan anggap panjang draf teks sudah memenuhi target waktu: ukur ulang setelah direkam.
+Use the [Creator Studio workflow](CREATOR-AGENTS.md#draft-narration-and-worksheets-from-the-syllabus) to select the syllabus, Bloom process, and task verb. Choose an original example that matches the Learning Goal, then prepare the supporting visuals and one exercise. At final review, check that both the example and the exercise address the same goal and that the answer is not revealed before the thinking pause. Download the student worksheet and teacher key separately. Measure the recorded narration; the text draft alone does not prove the video will fit the target duration.
 
-## Alur waktu dan gaya visual
+## Timing and visual style
 
-1. **Pembuka:** pertanyaan atau fenomena nyata lebih dulu; untuk preset 10 menit targetnya sekitar 30 detik.
-2. **Isi:** konsep → contoh terarah → miskonsepsi → satu soal dengan konteks baru. Pisahkan adegan dengan pengantar dan jeda alami. Pertahankan waktu berpikir sebelum jawaban muncul.
-3. **Penutup:** simpulkan kapan konsep berlaku dan arahkan penonton ke bab serta latihan lanjutan. Preset riset: **5 menit** ringkas, **10 menit** konsep mendalam (default), **15 menit** praktikum, grafik, atau soal bertahap. Dasar riset ada di [catatan Creator Studio](CREATOR-AGENTS.md#preset-durasi-video).
+1. **Opening:** Start with a question or a real phenomenon. For the 10-minute preset, aim for about 30 seconds.
+2. **Main section:** Explain the concept, work through an example, address a misconception, and give one question in a new context. Use natural transitions and pauses. Give viewers time to think before showing the answer.
+3. **Closing:** Summarise when the idea applies and direct viewers to the chapter and follow-up practice. Presets: **5 minutes** for a short lesson, **10 minutes** for a concept in depth (default), and **15 minutes** for practical work, graphs, or multi-step problems. See the [Creator Studio notes](CREATOR-AGENTS.md#video-duration-presets) for the research behind these choices.
 
-[Pelajaran energi Cognito](https://www.youtube.com/watch?v=JGwcDCeYRYo) menjadi referensi pendekatan visual, sedangkan [video 9702 PLA Academy](https://www.youtube.com/watch?v=Q7twwJbocDM) menjadi pembanding cakupan. Jangan menyalin naskah, visual, audio, atau urutan adegannya. Contoh kita: saat narasi mengatakan *“energy transfers to the surroundings”*, panah bergerak dari benda ke lingkungan dan label muncul pada saat yang sama. Gerakan dipakai untuk menjelaskan perubahan, bukan menghias layar.
+Use [Cognito's energy lesson](https://www.youtube.com/watch?v=JGwcDCeYRYo) as a visual reference and the [PLA Academy 9702 video](https://www.youtube.com/watch?v=Q7twwJbocDM) to compare scope. Do not copy their scripts, visuals, audio, or scene order. In our own example, when the narration says *“energy transfers to the surroundings”*, an arrow moves from the object to its surroundings and the label appears at the same moment. Use motion to explain a change, not to decorate the screen.
 
-**Kriteria pratinjau pertama:** satu adegan fisika 30–60 detik. Nilai ketepatan konsep dan satuan, kecocokan narasi dengan gerak serta label, keterbacaan ponsel, dan suara yang jelas. Gunakan hasil itu sebelum merender satu pelajaran penuh. Pratinjau bukan persetujuan untuk publikasi.
+**First preview:** Make one 30–60 second physics scene. Check the concept and units, sync between narration and labels or movement, phone readability, and clear audio. Use what you learn before rendering a full lesson. A preview is not approval to publish.
 
 ## Cognito: production tools and timing
 

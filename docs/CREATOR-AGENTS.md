@@ -1,50 +1,50 @@
-# Modul Creator Studio dan urutan pengembangan
+# Creator Studio modules and development roadmap
 
-## Yang berjalan sekarang
+## What works today
 
-| Tahap | Hasil | Batas sekarang |
+| Stage | Output | Current limits |
 | --- | --- | --- |
-| Ide | Tiga sudut untuk satu topik | Berbasis aturan; bukan estimasi permintaan |
-| Packaging | Judul, varian, arahan thumbnail, deskripsi | Tidak ada skor CTR atau rekomendasi yang diklaim dari data |
-| Outline | Pembuka, isi, dan penutup bertimestamp (5/10/15 menit), shot list, jeda latihan | Durasi masih target sampai narasi direkam |
-| Narasi dan worksheet | Learning Goal, teks narasi yang bisa diedit, lembar soal dan kunci terpisah | Draf berbasis aturan; perlu pemeriksaan guru sebelum dipakai |
-| QA | Daftar cek fakta, hak aset, aksesibilitas, persetujuan | Pemeriksaan manusia belum digantikan |
+| Ideas | Three angles for one topic | Rule-based suggestions, not estimates of demand |
+| Packaging | Title options, thumbnail direction, and description | No data-backed CTR score or recommendation is claimed |
+| Outline | Timestamped opening, main section, and closing (5/10/15 minutes), shot list, and practice pauses | Timings are targets until narration is recorded |
+| Narration and worksheet | Learning Goal, editable narration, and separate worksheet and answer key | Rule-based drafts still need teacher review |
+| Quality assurance | Checks for factual accuracy, asset rights, accessibility, and approvals | Human review is still required |
 
-Alur: **brief → ide → packaging → outline → catatan produksi → review manusia**. Pilihan pembuka menentukan ide, judul, thumbnail, serta adegan pertama. Durasi mengatur timeline, termasuk jeda soal. Satu draf menyimpan hasil dan tahapan, dapat diedit atau diekspor ke Markdown. Aplikasi menyiapkan teks dan arahan produksi; tidak membuat audio, media, atau unggahan. UI dan API memakai data yang sama. Antarmuka bahasa draf EN/ID tidak memerlukan layanan eksternal.
+Workflow: **brief → ideas → packaging → outline → production notes → human review**. The opening determines the angle, title, thumbnail, and first scene. The duration sets the timeline, including practice pauses. Each plan keeps its outputs and stages in one draft that can be edited or exported as Markdown. The app prepares text and production notes; it does not generate audio or other media, or upload content. The UI and API share the same data. English and Indonesian drafts do not require an external service.
 
-Lihat [Catatan Produksi Video](VIDEO-PRODUCTION.md) untuk temuan vidIQ, sinkronisasi audio dan animasi, serta rencana render lokal.
+See [Video Production Notes](VIDEO-PRODUCTION.md) for findings about vidIQ, syncing audio with animation, and the local rendering plan.
 
-## Draf narasi dan worksheet dari silabus
+<a id="draf-narasi-dan-worksheet-dari-silabus"></a>
+## Draft narration and worksheets from the syllabus
 
-1. Di [Creator Studio lokal](http://127.0.0.1:18081/), pilih **Silabus → Topik → Bagian → Use for a plan**. Pilih bahasa draf, kedalaman, proses kognitif Bloom, dan kata kerja soal. Satu kata kerja tidak otomatis menentukan tingkat Bloom; tuntutan soal dan bukti pemahaman tetap menentukan kedalamannya. Lihat [peta silabus](SYLLABUS-MAP.md) dan [panduan kedalaman](LEARNING-DEPTH.md).
-2. Isi **Learning Goal** jika ingin tujuan yang lebih terukur. Jika kosong, Creator Studio membuat draf tujuan dari pilihan kata kerja dan topik. **Generate narration draft** menghasilkan pembuka, isi, dan penutup. Lengkapi arahan dalam kurung, contoh, dan alasan jawaban sebelum merekam.
-3. **Buat, buka, edit, atau hapus** draf dari Saved plans. Kombinasi bagian silabus, tingkat, proses Bloom, kata kerja, dan bahasa yang sama hanya memiliki satu draf; untuk topik tanpa silabus, nama topik menggantikan bagian silabus. Tanda draf mengikuti data yang tersimpan, bukan checklist kemajuan belajar. Gunakan **Open existing draft** untuk melanjutkan. Jika dihapus, kombinasi itu bisa dibuat ulang. Draf lama tetap bisa dibuka; **Edit → Save changes** menambahkan struktur baru tanpa perlu membuat salinan.
-4. Buka **Worksheet** dan **Separate answer key** untuk mengunduh dua berkas Markdown. Periksa berkas siswa sebelum dibagikan: kunci tidak ikut dalam unduhan soal. Bagian pengukuran AS 9702 dan kinematika IB yang sudah memiliki contoh memakai data orisinal dan solusi lengkap. Untuk bagian lain, lengkapi contoh pada latihan terpandu; kuncinya berupa kriteria jawaban terbuka.
-5. Tautan **sumber resmi** tampil ketika bagian silabus dipilih; [peta silabus](SYLLABUS-MAP.md) dan [panduan kedalaman](LEARNING-DEPTH.md) juga tersedia dari brief, draf, dan unduhan. Tinjau bahwa tujuan, narasi, visual, soal, dan kunci mengukur kemampuan yang sama. Ikuti [panduan produksi](VIDEO-PRODUCTION.md) sebelum membuat audio atau video.
+1. In [local Creator Studio](http://127.0.0.1:18081/), choose **Syllabus → Topic → Section → Use for a plan**. Select the draft language, depth, Bloom cognitive process, and task verb. A verb on its own does not determine the Bloom level. The task and the evidence learners must produce determine its depth. See the [syllabus map](SYLLABUS-MAP.md) and [learning-depth guide](LEARNING-DEPTH.md).
+2. Enter a **Learning Goal** if you want a more measurable objective. If left blank, Creator Studio drafts one from your topic and verb. **Generate narration draft** creates the opening, main section, and closing. Complete the notes in brackets, examples, and answer reasoning before recording.
+3. Create, open, edit, or delete drafts in **Saved plans**. There is only one draft per combination of syllabus section, depth, Bloom process, task verb, and language. Without a syllabus, the topic name replaces the section. The draft indicator reflects what is saved, not learning progress. Use **Open existing draft** to continue. You can recreate a deleted combination. Existing drafts still open; **Edit → Save changes** adds the new structure without making a copy.
+4. Open **Worksheet** and **Separate answer key** to download two Markdown files. Check the student file before sharing it; the answer key is not included with the questions. The prepared AS 9702 measurement and IB kinematics examples use original data and full solutions. For other sections, complete the guided practice examples; the key provides open-ended marking criteria.
+5. A link to the **official source** appears when you select a syllabus section. The [syllabus map](SYLLABUS-MAP.md) and [learning-depth guide](LEARNING-DEPTH.md) are also available from the brief, draft, and downloads. Check that the objective, narration, visuals, questions, and answer key assess the same skill. Follow the [production guide](VIDEO-PRODUCTION.md) before making audio or video.
 
-## Tahap berikutnya, urut menurut manfaat
+## Next steps, in priority order
 
-1. **Riset kanal, read-only.** Tambahkan adapter resmi [YouTube Data API](https://developers.google.com/youtube/v3) dan [YouTube Analytics API](https://developers.google.com/youtube/analytics); pisahkan statistik publik dan statistik kanal sendiri yang memerlukan OAuth dan persetujuan pemilik. Simpan waktu pengambilan, rentang tanggal, dan sumber. Untuk video baru gunakan perbandingan umur publikasi setara, bukan ranking angka mentah. Kuota, timeout, exponential backoff, cache, dan pembatalan job harus eksplisit.
-2. **Ruang kerja dan hak akses.** Pisahkan workspace/tenant pada setiap query. Terapkan owner, editor, reviewer dan viewer di backend. Tambahkan auth, sesi server, CSRF untuk mutasi, audit, penghapusan akses, retensi, dan uji penolakan lintas workspace. Rahasia hanya di secret store. Tidak ada akun produksi atau database bersama di tahap demo.
-3. **Agen naskah, visual dan QA.** Satu worker per tugas yang dapat diputar ulang; input/output berversi dan tervalidasi. Gunakan adaptor model dengan mode fixture, limit biaya dan durasi, cancel, retry terbatas, serta review fakta dan latihan fisika. Anggap hasil riset dan masukan model sebagai data tak tepercaya. FFmpeg untuk render lokal dan subtitle; gunakan suara/aset hanya dengan izin pemilik. Teks awal sudah dibuat dari aturan lokal; generasi naskah lengkap dan audio belum tersedia.
-4. **Tinjau lalu rilis.** Simpan snapshot final (video, judul, deskripsi, visibilitas, channel dan waktu). Owner menyetujui snapshot persis itu. Untuk publikasi kemudian gunakan OAuth dengan scope yang sesuai, kunci idempotensi, rekonsiliasi status, dan audit. Kredensial publish terpisah dari read-only. Saat koneksi gagal, jangan unggah ulang sebelum status pertama jelas.
+1. **Read-only channel research.** Add official [YouTube Data API](https://developers.google.com/youtube/v3) and [YouTube Analytics API](https://developers.google.com/youtube/analytics) adapters. Keep public statistics separate from your own channel statistics, which require OAuth and owner consent. Record the source, retrieval time, and date range. Compare new videos at the same age after publication instead of ranking raw counts. Define quota handling, timeouts, exponential backoff, caching, and job cancellation.
+2. **Workspaces and access.** Scope each query to the correct workspace or tenant. Enforce owner, editor, reviewer, and viewer roles in the backend. Add authentication, server sessions, CSRF protection for changes, audit records, access revocation, retention, and tests confirming that access across workspaces is denied. Keep secrets in a secret store. Do not use production accounts or shared databases in the demo.
+3. **Scripting, visuals, and QA agents.** Use one repeatable worker per task, with versioned and validated inputs and outputs. Give model adapters a fixture mode, cost and time limits, cancellation, bounded retries, and review of physics facts and exercises. Treat research and model inputs as untrusted data. Use FFmpeg for local rendering and subtitles. Use recordings and assets only with the owner's permission. Initial drafts use local rules; full script and audio generation are not yet available.
+4. **Review, then publish.** Save the exact final video, title, description, visibility, channel, and time for owner approval. For future publishing, use OAuth with the appropriate scope, an idempotency key, status reconciliation, and an audit record. Keep publishing credentials separate from read-only credentials. If a connection drops, check the result of the first upload before retrying.
 
-**Kriteria P0:** satu topik fisika dapat menjadi draf lengkap untuk ditinjau dari dashboard, tanpa akses jaringan saat runtime. **Kriteria P1:** pemilik melihat data resmi kanal sendiri, bukan data fixture. Perlu OAuth proyek milik pemilik sebelum P1 dapat diuji nyata. Penerapan VPS/public, agen AI dan upload YouTube belum dibuka.
+**P0:** Produce a complete draft for one physics topic, ready to review in the dashboard, without runtime network access. **P1:** Show the owner official channel data rather than fixture data. An owner-controlled OAuth project is needed for a live P1 test. VPS or public deployment, AI agents, and YouTube uploads have not been enabled.
 
+## Physics books and YouTube
 
-## Buku fisika × YouTube
+Use the book as the main source. A chapter can have English and Indonesian videos or different lesson types, such as a concept lesson, demonstration, or practice session. Reuse a suitable video if it is already public. The initial catalogue links the **AS Level 9702 Topic 01** summary with two published videos. Selecting a chapter adds a link back to the reading in the draft description. The app does not yet read chapter contents automatically, edit book pages, or generate QR codes.
 
-Buku adalah sumber utama. Satu bab dapat memiliki versi video EN/ID atau beberapa jenis video (konsep, demonstrasi, latihan). Jangan membuat video baru apabila aset yang tepat sudah tayang. Katalog awal memasangkan ringkasan **AS Level 9702 Topik 01** dengan dua video yang sudah tayang. Memilih bab menambahkan tautan balik ke bacaan pada draf deskripsi. Aplikasi belum membaca isi bab secara otomatis dan belum mengubah halaman buku atau membuat QR.
+The app has one target channel: [Physics Ecosystem](https://studio.youtube.com/channel/UCwWKL24pCVZB0EgMgQkN8vA) (`UCwWKL24pCVZB0EgMgQkN8vA`). This ID is not a credential. The status is **target only**: Creator Studio itself has not been granted OAuth access. A connection used for earlier publishing does not give this app a token. When implementing uploads, check that the OAuth channel matches this ID, never send drafts automatically, and record the URL after YouTube confirms visibility. After approval, the queue may upload and publish **that exact approved version** without another click. For a custom integration, see [videos.insert](https://developers.google.com/youtube/v3/docs/videos/insert), including visibility limits for unaudited API projects.
 
-Tujuan kanal tunggal: [Physics Ecosystem](https://studio.youtube.com/channel/UCwWKL24pCVZB0EgMgQkN8vA) (`UCwWKL24pCVZB0EgMgQkN8vA`). ID ini bukan kredensial. Status saat ini **target only**: aplikasi ini sendiri belum diberi akses OAuth. Koneksi yang dipakai untuk publikasi sebelumnya tidak memberikan token ke aplikasi baru. Saat upload diimplementasikan, cocokkan kanal OAuth dengan ID ini, jangan kirim draf otomatis, dan catat URL setelah YouTube mengonfirmasi visibilitas. Setelah disetujui, antrean boleh mengunggah dan menayangkan **versi yang disetujui itu** tanpa klik ulang. Untuk integrasi sendiri, lihat [videos.insert](https://developers.google.com/youtube/v3/docs/videos/insert), termasuk batas visibilitas untuk proyek API yang belum diaudit.
+See the [Learning Depth Guide](LEARNING-DEPTH.md) for task verbs, core concepts, practical work, and evidence of understanding at each level.
 
+<a id="preset-durasi-video"></a>
+## Video duration presets
 
-Lihat [Panduan Kedalaman Belajar](LEARNING-DEPTH.md) untuk kata kerja soal, konsep inti, praktikum, dan bukti pemahaman per tingkat.
+- **5 minutes:** introduce or review one idea.
+- **10 minutes (default):** one learning goal, one worked example, and one transfer question that asks learners to explain their reasoning. Opening: 0:00–0:30. Main section: through 9:15. Closing: through 10:00.
+- **15 minutes:** practical work, graph interpretation, or a multi-step problem.
 
-## Preset durasi video
-
-- **5 menit**, pengenalan atau review satu gagasan.
-- **10 menit (default)**, satu tujuan belajar, satu contoh lengkap, dan satu soal transfer yang harus dijelaskan alasannya. Pembuka 0:00–0:30; isi sampai 9:15; penutup sampai 10:00.
-- **15 menit**, praktikum, pembacaan grafik, atau soal beberapa langkah.
-
-Ini keputusan desain, bukan batas durasi dari penelitian. Riset [durasi dan keterlibatan MOOC](https://juhokim.com/files/LAS2014-Engagement.pdf), [segmentasi](https://maria-wirzberger.de/wp-content/uploads/2019/01/Rey2019_Article_AMeta-analysisOfTheSegmentingE.pdf), dan [kuis di sela kuliah](https://pmc.ncbi.nlm.nih.gov/articles/PMC3631699/) mendukung pemisahan subbagian dan cek pemahaman. Tontonan yang bertahan tidak membuktikan pemahaman; gunakan soal dengan konteks baru.
+These are design choices, not research-based duration limits. Research on [MOOC video length and engagement](https://juhokim.com/files/LAS2014-Engagement.pdf), [segmentation](https://maria-wirzberger.de/wp-content/uploads/2019/01/Rey2019_Article_AMeta-analysisOfTheSegmentingE.pdf), and [quizzes during lectures](https://pmc.ncbi.nlm.nih.gov/articles/PMC3631699/) supports breaking lessons into sections and checking understanding. Watch time does not prove learning; ask a question in a new context.
