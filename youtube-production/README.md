@@ -2,6 +2,25 @@
 
 Render an original graph as a Full HD MP4, pair it with a short assessment, and check the result before publishing. This starter is for Physics, Mathematics, Biology, and Chemistry teachers. The example starts with an invented speed–time graph: a cyclist travels at 3 m/s for 4 s, so the distance is 12 m.
 
+## Objectives
+
+By the end of this tutorial, you’ll be able to:
+
+1. Create and play a Full HD teaching video on Windows, macOS, or Linux.
+2. Use a speed–time graph to explain the worked example and check understanding with a different problem.
+3. Add your own voiceover if you wish and check the video before publishing.
+
+## Table of contents
+
+1. **Choose your operating system:** [Windows](#windows-quick-start-same-as-the-beginner-pdf) · [macOS](#macos-quick-start) · [Linux](#linux-quick-start-ubuntu-and-debian)
+2. [Notes for all three systems](#notes-for-all-three-systems)
+3. [Alternative setup: use an existing Python environment](#1-set-up-once-alternative-existing-python-environment)
+4. [Check the render and add an optional voiceover](#2-render-the-example-and-check-it)
+5. [Pair the animation with a worksheet](#3-pair-the-animation-with-a-worksheet)
+6. [Adapt it for your subject](#4-adapt-it-for-your-subject)
+7. [Make a vertical version and review privacy](#5-make-a-vertical-version-and-review-privacy)
+8. [Conclusion](#conclusion)
+
 ## Windows quick start (same as the beginner PDF)
 
 1. In PowerShell, install [uv](https://docs.astral.sh/uv/getting-started/installation/) and reopen PowerShell when installation finishes:
@@ -145,3 +164,7 @@ The vertical version recomposes the graph instead of cropping the widescreen fil
 **Release checklist:** verify the objective, units, example, worksheet and answers; check the phone playback and captions; keep the upload private until [1080p processing](https://support.google.com/youtube/answer/71674?hl=en-GB) has completed. Verify the full video is public and available before using it in a worksheet QR or publishing a companion Short. Keep the teacher key separate. This starter does not automate publishing.
 
 Related: [production playbook](../docs/PRODUCTION-PLAYBOOK.md) · [brand overlays](../brand-kit/subscribe/README.md).
+
+## Conclusion
+
+Your first video is ready when the Full HD clip plays through and shows why **3 m/s × 4 s = 12 m**. With the worksheet, the learner should be able to repeat the reasoning with new numbers and explain why one cyclist travels **10 m** and the other **8 m**. If you add narration, play the whole clip again to check that the voice matches the graph. Keep it private until you’ve checked the final video.
