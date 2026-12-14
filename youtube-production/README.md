@@ -20,6 +20,61 @@ Render an original graph as a Full HD MP4, pair it with a short assessment, and 
 
 If the clip plays, skip to [the worksheet](#3-pair-the-animation-with-a-worksheet). To add a voiceover, install FFmpeg (`winget install --id=Gyan.FFmpeg -e`), reopen PowerShell, and follow the optional voiceover step below. Replace its `render/videos/...` input with the `media/videos/...` path in step 3.
 
+## macOS quick start
+
+1. **Open Terminal.** Press **Command + Space**, type **Terminal**, and press Return. Run `brew --version`. If Homebrew is not installed, follow [the official Homebrew guide](https://brew.sh/), including its instructions to make the `brew` command available. Then run:
+
+   ```bash
+   brew install uv cairo pango pkg-config
+   uv --version
+   ```
+
+   If macOS asks for the Command Line Tools, install them and retry.
+
+2. **Download and open the example.** On the [repository page](https://github.com/sugeng-riyanto/Physics-Ecosystem), select **Code → Download ZIP**. Double-click the ZIP in Finder. Find the `youtube-production` folder inside the extracted folder. In Terminal, type `cd` followed by a space, drag that folder into Terminal, and press Return. Run `ls speed_time_demo.py` to check you are in the right folder.
+
+3. **Create the video.** In the same Terminal window, run:
+
+   ```bash
+   uvx --python 3.12 manim@0.22.1 -qh --fps 30 speed_time_demo.py SpeedTimeDemo
+   ```
+
+4. **Play the result.** Open the clip in your default video player:
+
+   ```bash
+   open media/videos/speed_time_demo/1080p30/SpeedTimeDemo.mp4
+   ```
+
+   You should see a silent, eight-second Full HD clip. The graph appears first, then the answer: **12 m**.
+
+## Linux quick start (Ubuntu and Debian)
+
+1. **Open Terminal and install the tools.** Run these lines in order. The first two may ask for your password. Linux may show no characters as you type it.
+
+   ```bash
+   sudo apt update
+   sudo apt install curl ca-certificates build-essential python3-dev pkg-config libcairo2-dev libpango1.0-dev
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+   ```
+
+   Close Terminal and open it again. Run `uv --version`. If the command is not found, follow the PATH instructions printed by the installer. On Fedora, Arch, or another distribution, use [Manim’s Linux dependency guide](https://docs.manim.community/en/stable/installation/uv.html) instead of the `apt` commands, then continue below.
+
+2. **Download and open the example.** On the [repository page](https://github.com/sugeng-riyanto/Physics-Ecosystem), select **Code → Download ZIP**, then extract it in your file manager. Open the extracted `youtube-production` folder. Use **Open in Terminal** if your file manager offers it. Otherwise, copy the folder’s full path and run `cd "/full/path/to/youtube-production"` with your actual path. Run `ls speed_time_demo.py` to confirm you are in the right folder.
+
+3. **Create the video.** In the same Terminal window, run:
+
+   ```bash
+   uvx --python 3.12 manim@0.22.1 -qh --fps 30 speed_time_demo.py SpeedTimeDemo
+   ```
+
+4. **Play the result.** In your file manager, open `media → videos → speed_time_demo → 1080p30` and play `SpeedTimeDemo.mp4`. You should see the same silent, eight-second Full HD clip and the answer **12 m**.
+
+## Notes for all three systems
+
+- The first render takes longer because `uvx` downloads Python and Manim. You don’t need LaTeX for this example.
+- If the command cannot find `speed_time_demo.py`, check that your terminal is inside `youtube-production`, not the main repository folder.
+- Add FFmpeg only when you want to combine video and audio: `winget install --id=Gyan.FFmpeg -e` on Windows, `brew install ffmpeg` on macOS, or `sudo apt install ffmpeg` on Ubuntu and Debian. Run `ffmpeg -version` to check. For the quick-start video, use the file under `media/videos/` as the input to the optional voiceover command below.
+
 ## 1. Set up once (alternative: existing Python environment)
 
 Install [Manim Community Edition](https://docs.manim.community/en/stable/installation/uv.html) in a project environment and [FFmpeg](https://ffmpeg.org/download.html) with ffprobe on your PATH. The demo uses plain text, not LaTeX. Open a terminal in the folder containing this README and `speed_time_demo.py`. You can download the repository ZIP instead of using Git.
