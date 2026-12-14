@@ -2,7 +2,25 @@
 
 Render an original graph as a Full HD MP4, pair it with a short assessment, and check the result before publishing. This starter is for Physics, Mathematics, Biology, and Chemistry teachers. The example starts with an invented speed–time graph: a cyclist travels at 3 m/s for 4 s, so the distance is 12 m.
 
-## 1. Set up once
+## Windows quick start (same as the beginner PDF)
+
+1. In PowerShell, install [uv](https://docs.astral.sh/uv/getting-started/installation/) and reopen PowerShell when installation finishes:
+
+   ```powershell
+   winget install --id=astral-sh.uv -e
+   ```
+
+2. Download the repository with **Code → Download ZIP**, extract it, and open the `youtube-production` folder. Click the File Explorer address bar, type `powershell`, and press Enter. Run:
+
+   ```powershell
+   uvx --python 3.12 manim@0.22.1 -qh --fps 30 speed_time_demo.py SpeedTimeDemo
+   ```
+
+3. Open `media/videos/speed_time_demo/1080p30/SpeedTimeDemo.mp4`. Expect a silent, eight-second Full HD clip showing 3 m/s × 4 s = 12 m. This command sets up Python and Manim for the demo; you don't need a separate installation of either or LaTeX.
+
+If the clip plays, skip to [the worksheet](#3-pair-the-animation-with-a-worksheet). To add a voiceover, install FFmpeg (`winget install --id=Gyan.FFmpeg -e`), reopen PowerShell, and follow the optional voiceover step below. Replace its `render/videos/...` input with the `media/videos/...` path in step 3.
+
+## 1. Set up once (alternative: existing Python environment)
 
 Install [Manim Community Edition](https://docs.manim.community/en/stable/installation/uv.html) in a project environment and [FFmpeg](https://ffmpeg.org/download.html) with ffprobe on your PATH. The demo uses plain text, not LaTeX. Open a terminal in the folder containing this README and `speed_time_demo.py`. You can download the repository ZIP instead of using Git.
 
