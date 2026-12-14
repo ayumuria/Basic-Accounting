@@ -1,48 +1,74 @@
 # Physics Ecosystem: Creator Studio
 
-Physics Ecosystem helps teachers turn a syllabus topic into a lesson plan for YouTube: a learning goal, a draft title and thumbnail brief, a narration outline, and matching student practice. This repository contains two starting points: a hands-on video tutorial and a separate local planning app.
+Make a short teaching video or plan a physics lesson. You can try the video example **without installing Creator Studio**.
 
-## Start here
+- **Teachers and first-time users:** [Make your first video on Windows](#make-your-first-video-on-windows).
+- **If you want the planning app:** [Run Creator Studio locally](#run-creator-studio-locally).
 
-| If you want to… | Open |
-| --- | --- |
-| **Make your first teaching video** | [YouTube Production Starter](youtube-production/README.md#windows-quick-start-same-as-the-beginner-pdf). Render an eight-second Full HD speed–time graph on Windows, then try the worksheet or add your own voiceover. The tutorial also includes adaptations for Mathematics, Biology, and Chemistry. |
-| **Plan a physics lesson in the app** | [Run Creator Studio locally](#run-creator-studio-locally). Choose a syllabus section and create an editable draft. |
-| **Review the full production workflow** | [Production Playbook and Lesson Catalog](docs/PRODUCTION-PLAYBOOK.md) (Indonesian), including example lessons, video presets, narration, worksheets, and quality checks. |
-| **Find visual assets** | [Subscribe and Bell Brand Kit](brand-kit/subscribe/README.md), with curriculum palettes, icons, and transparent overlays for Physics, Math, and PlayLab. |
+## Make your first video on Windows
 
-**Project status:** Creator Studio is a local, rule-based prototype. It does not use LLM agents to create drafts, fetch real YouTube analytics, render video, or publish to YouTube. The tutorial renders video separately using Manim. Physics Ecosystem is independent of ScanGrade and ScanMeet and is not affiliated with vidIQ.
+**You’ll make:** an eight-second video that uses a speed–time graph to show why a cyclist travelling at 3 m/s for 4 seconds covers 12 m.
 
-## Plan a lesson
+1. **Install uv.** Open **PowerShell** from the Start menu. Paste this line, press Enter, and wait for the installation to finish.
 
-1. **Choose a syllabus section.** The [syllabus references](docs/SYLLABUS-REFERENCES.md) and [topic and section map](docs/SYLLABUS-MAP.md) cover Cambridge, the Indonesian national curriculum, IB, CSCA, and OSN 2026. The dashboard shows syllabus, topic, and section. Progress checklists stay in the same browser.
-2. **Set the learning goal.** Choose the language, learning depth, Bloom’s cognitive process, and a command word. If you leave **Learning Goal** blank, the app fills it in when it creates the draft. See [syllabus autocomplete](docs/SYLLABUS-AUTOCOMPLETE.md) and the [learning depth guide](docs/LEARNING-DEPTH.md). The guide is a teaching aid, not an official cross-curriculum glossary.
-3. **Review the script and practice.** The opening, main section, and closing are draft scripts, not recordings. Student worksheets and teacher keys download as separate Markdown files with syllabus references. Some sections have original questions with worked solutions; others provide guided questions and answer criteria that still need a lesson-specific example.
-4. **Check that everything teaches the same goal.** Use **Lesson alignment and quality review** to match the narration, visuals, and worksheet. Work through one worksheet question in the video, with time for students to think before revealing the answer. Use the other two for follow-up practice. Before release, check the audience, concept accuracy, depth, audio, slide and subtitle timing, and whether students can apply the concept to a new question.
+   ```powershell
+   winget install --id=astral-sh.uv -e
+   ```
 
-When planning practical work, distinguish hands-on exams, written planning and analysis, and enrichment. The CSCA and TKA experiment examples are enrichment, not official practical exam components.
+   Close PowerShell when it finishes. If Windows cannot find `winget`, install or update **App Installer** from the Microsoft Store, then try again.
 
-### Manage and back up drafts
+2. **Download the example.** At the top of this repository page, select **Code → Download ZIP**. In Downloads, right-click the ZIP file and select **Extract All**. Open the extracted folder, then open `youtube-production`. You should see `speed_time_demo.py` inside.
 
-Create, open, edit, or delete drafts. The app keeps one draft per combination of settings. Syllabus badges reflect saved drafts and are separate from the browser’s progress checklist. Older drafts can be refreshed with **Edit → Save changes**.
+3. **Create the video.** In that folder, click the File Explorer address bar, type `powershell`, and press Enter. Paste this line and press Enter again:
 
-In **Saved Plans**, use **Export JSON** for a backup you can reimport or **Export Markdown** for a readable copy. **Import JSON** validates the backup and opens it in the form; it does not save until you choose **Save imported draft**. Imports include the brief, script edits, questions, and answers, but not IDs, publication status, or browser checklist flags. If the draft already exists, choose **Open existing draft** instead. Keep JSON backups private: they can contain answer keys.
+   ```powershell
+   uvx --python 3.12 manim@0.22.1 -qh --fps 30 speed_time_demo.py SpeedTimeDemo
+   ```
+
+   The first run downloads Python and Manim for you. You don’t need to install them separately.
+
+4. **Play the result.** Inside `youtube-production`, open `media → videos → speed_time_demo → 1080p30`, then play `SpeedTimeDemo.mp4`. The clip has no sound. You should see the graph, a short pause, and the answer **12 m**.
+
+**Next:** The [YouTube Production Starter](youtube-production/README.md) shows how to add your own voice, use the matching worksheet, and adapt the example for Mathematics, Biology, or Chemistry. You don’t need FFmpeg to make the first silent clip; install it when you’re ready to add audio.
 
 ## Run Creator Studio locally
 
-You need Rust (see `rust-toolchain.toml`) and a C compiler for native dependencies. The repository includes compiled CSS, so the dashboard does not rely on a CDN. You only need Node.js 24 and npm if you rebuild the CSS.
+Creator Studio is a local prototype for planning lessons. It creates editable drafts from built-in rules. It does not use AI agents, fetch YouTube analytics, render videos, or publish them. It is separate from ScanGrade and ScanMeet and is not affiliated with vidIQ.
 
-From the repository root:
+1. **Install the tools.** You’ll need Rust (see `rust-toolchain.toml`) and a C compiler. You only need Node.js 24 and npm if you plan to rebuild the CSS.
+2. **Open the main repository folder.** Open a terminal in the folder that contains `Cargo.toml`, then run:
 
-```bash
-cargo run --locked
-```
+   ```bash
+   cargo run --locked
+   ```
 
-Open [http://127.0.0.1:8080](http://127.0.0.1:8080). For a first test, select **Besaran Fisika dan Satuan** (Physical Quantities and Units), choose Indonesian, and select a duration and an opening approach. The default is 10 minutes; 5 and 15 minutes are also available. Choose a related chapter and add an audience and learning goal if needed. Review the generated draft before downloading it.
+3. **Open the app.** Visit [http://127.0.0.1:8080](http://127.0.0.1:8080). Try **Besaran Fisika dan Satuan** (Physical Quantities and Units), choose a language, and select a duration. The default is 10 minutes.
+4. **Review your first draft.** Set one learning goal. Check that the script, visuals, and worksheet all support that goal. Download the student worksheet and teacher key separately. The scripts are drafts, not voice recordings.
 
-The default mode keeps up to 100 drafts in memory. To keep drafts after restarting, set `CREATOR_LOCAL_DRAFTS` to an absolute JSON file path in a private, writable folder. Run only one app instance per file. This option is ignored when `DATABASE_URL` is set.
+**Keep the app on your computer.** It has no sign-in or role-based access controls. Don’t expose it to the internet.
 
-**Keep the demo on localhost.** It has no sign-in or role-based access control. Do not expose it to the internet.
+## Lesson planning resources
+
+- [Syllabus references](docs/SYLLABUS-REFERENCES.md) and [topic and section map](docs/SYLLABUS-MAP.md): Cambridge, the Indonesian national curriculum, IB, CSCA, and OSN 2026.
+- [Learning depth guide](docs/LEARNING-DEPTH.md) and [syllabus autocomplete](docs/SYLLABUS-AUTOCOMPLETE.md): choose the right level, learning goal, and command word. The depth guide is a teaching aid, not an official glossary.
+- [Production playbook](docs/PRODUCTION-PLAYBOOK.md) (Indonesian): example lessons, video formats, narration, worksheets, and quality checks.
+- [Subscribe and Bell Brand Kit](brand-kit/subscribe/README.md): palettes, icons, and overlays for Physics, Math, and PlayLab.
+
+For a draft you plan to publish, check the concept, audio, captions, and timing. Give learners time to try a question before you show the answer, then check whether they can apply the same idea to a new problem. Distinguish official practical assessments from enrichment. The CSCA and TKA examples are not official practical exam components.
+
+<details>
+<summary>Manage, save, and back up drafts</summary>
+
+Creator Studio keeps one draft per combination of settings. Saved draft badges are separate from the progress checklist, which stays in the same browser. Use **Edit → Save changes** to refresh an older draft.
+
+In **Saved Plans**, choose **Export JSON** to make a backup you can import, or **Export Markdown** to make a readable copy. **Import JSON** shows a preview first. Choose **Save imported draft** to save it. Imports don’t carry over IDs, publication status, or browser checklist flags. If the draft already exists, choose **Open existing draft**. Keep backups private because they may contain answer keys.
+
+By default, the app stores up to 100 drafts in memory. To keep drafts after restarting, set `CREATOR_LOCAL_DRAFTS` to an absolute JSON file path in a private, writable folder. Run one app instance per file. The setting is ignored if `DATABASE_URL` is set.
+
+</details>
+
+<details>
+<summary>Developer setup: frontend, PostgreSQL, vidIQ, and local API</summary>
 
 ### Rebuild the frontend and run checks
 
@@ -91,7 +117,7 @@ Follow [vidIQ’s MCP setup guide](https://support.vidiq.com/en/articles/1508243
 
 Creator Studio reads the private file when you click the check button, so no restart is needed. The key is not stored in the repository, draft JSON, or browser. To disconnect locally, remove `~/.config/physics-ecosystem/vidiq.key`. To invalidate the key, revoke it in vidIQ.
 
-## Local API
+### Local API
 
 | Endpoint | What it does |
 | --- | --- |
@@ -114,3 +140,5 @@ Creator Studio reads the private file when you click the check button, so no res
 Use `id` for Indonesian or `en` for English. The optional `brief` can include `duration_seconds` (300, 600, or 900), `angle` (`prediction`, `demonstration`, or `misconception`), `audience`, `objective`, `depth` (`basic`, `intermediate`, or `advanced`), and references such as `chapter_id` or `syllabus_section_id`. Existing drafts and requests without a `brief` are still supported.
 
 See the [Creator Studio integration roadmap](docs/CREATOR-AGENTS.md) for planned work. No Google, vidIQ, or AI service keys are required to try the local app.
+
+</details>
