@@ -9,6 +9,7 @@ By the end of this guide, you’ll be able to:
 1. Create and play a short teaching video on your computer or in a browser.
 2. Use Creator Studio to draft a physics lesson with one clear learning goal.
 3. Find the matching worksheet resources and check the lesson before sharing it.
+4. Organise a syllabus, production spreadsheet, and voice recordings so ChatGPT can help prepare your own lesson.
 
 ## Table of contents
 
@@ -19,7 +20,8 @@ By the end of this guide, you’ll be able to:
 5. [Lesson planning resources](#lesson-planning-resources)
 6. [Quality checklist before publishing](youtube-production/README.md#quality-checklist-before-publishing)
 7. [Drafts and developer reference](#drafts-and-developer-reference)
-8. [Conclusion](#conclusion)
+8. [Prepare your own lesson with ChatGPT](#prepare-your-own-lesson-with-chatgpt)
+9. [Conclusion](#conclusion)
 
 ## Make your first video on Windows
 
@@ -67,7 +69,7 @@ Creator Studio is a local prototype for planning lessons. It creates editable dr
 
 - [Syllabus references](docs/SYLLABUS-REFERENCES.md) and [topic and section map](docs/SYLLABUS-MAP.md): Cambridge, the Indonesian national curriculum, IB, CSCA, and OSN 2026.
 - [Learning depth guide](docs/LEARNING-DEPTH.md) and [syllabus autocomplete](docs/SYLLABUS-AUTOCOMPLETE.md): choose the right level, learning goal, and command word. The depth guide is a teaching aid, not an official glossary.
-- [Production playbook](docs/PRODUCTION-PLAYBOOK.md) (Indonesian): example lessons, video formats, narration, worksheets, and quality checks.
+- [Production playbook](docs/PRODUCTION-PLAYBOOK.md): example lessons, video formats, narration, worksheets, and quality checks.
 - [Subscribe and Bell Brand Kit](brand-kit/subscribe/README.md): palettes, icons, and overlays for Physics, Math, and PlayLab.
 
 For a draft you plan to publish, check the concept, audio, captions, and timing. Give learners time to try a question before you show the answer, then check whether they can apply the same idea to a new problem. Distinguish official practical assessments from enrichment. The CSCA and TKA examples are not official practical exam components.
@@ -160,6 +162,65 @@ Use `id` for Indonesian or `en` for English. The optional `brief` can include `d
 See the [Creator Studio integration roadmap](docs/CREATOR-AGENTS.md) for planned work. No Google, vidIQ, or AI service keys are required to try the local app.
 
 </details>
+
+## Prepare your own lesson with ChatGPT
+
+Use this workflow after the silent demo plays. You’ll organise the sources, map one learning objective, record your own voice, and prepare files for a first render. You can do the planning in a browser and record on your phone.
+
+### 1. Make one private folder for the lesson
+
+Create the folders below on your computer or in a private Google Drive folder. Use a lesson ID such as `PHY-001` in your spreadsheet and filenames so you can match each file to the right lesson.
+
+```text
+PHY-001/
+  01-syllabus/       Official PDF and a short source note
+  02-plan/           Lesson brief, script, and storyboard
+  03-audio-private/  Original recordings and selected takes
+  04-visuals/        Original diagrams, graphs, and asset credits
+  05-output/         Preview MP4, captions, thumbnail, and student worksheet
+  06-teacher-private/ Answer key and marking guidance
+```
+
+Keep the official PDF as received. In the source note, record the issuer, official URL, subject or programme, syllabus code, edition or exam years, and the relevant page, section, and objective code. If a PDF is scanned, compare any extracted text with the original page, especially equations, graphs, and subscripts. Mark an objective **Not verified** if you cannot match it to the source. Keep restricted PDFs, recordings, student information, and teacher keys out of public GitHub folders. Share reviewed student files individually rather than opening the parent folder.
+
+### 2. Set up the production spreadsheet
+
+Create a Google Sheet with two tabs, **Sources** and **Lessons**. Paste each tab-separated header into cell A1 of its tab. Freeze the first row, turn on filtering, and enter one row per source or lesson.
+
+**Sources**
+
+```text
+Source ID	Authority	Subject and syllabus code	Edition or exam years	Level or tier	Official URL	Private file link	Page or section	Objective code	Verification
+```
+
+**Lessons**
+
+```text
+Lesson ID	Source ID	Objective code	Audience	Lesson language	Learning objective	Original example	Audio file and take	Student worksheet	Private answer key	Preview link	QC status	Public URL
+```
+
+Give the official PDF a source ID such as `SRC-001`. In the `PHY-001` lesson row, enter `SRC-001`, the verified objective code, the audience, and the language. Write one measurable objective, such as **Calculate distance from the area under a speed–time graph**. Use new example data you can check yourself. Track status as **Draft → Ready to render → In review → Ready to publish → Published**. Update the same row as the lesson progresses. Don’t fill in the public URL until the video has actually been published and tested without signing in. Keep the working spreadsheet private if it contains links to restricted material.
+
+### 3. Record your own voice
+
+1. Write a short narration first. Mark where the opening, example, thinking pause, and recap start. Read it aloud once before recording.
+2. Use your phone’s voice recorder or a computer recording app. Record a 10–15 second test in a quiet room with the microphone about 15–20 cm away and slightly to one side. Play the test back with headphones to check for echo, clipping, background noise, and clear pronunciation.
+3. Record one take per scene at a natural pace. Leave brief silence before and after each take. Say the numbers and units aloud, pause between ideas, and record without background music. Keep the originals private. Name each take, for example `PHY-001-S02-take01.m4a`. Use WAV if available; M4A is fine for a raw take.
+4. Listen to the selected takes from beginning to end. Record their filenames and durations in your plan. Time the scene to the finished recording instead of speeding up the voice to fit. Use the original recording as narration; a voice clone is not required. See the [voice recording guide](docs/VOICE-STUDIO.md) or the [FFmpeg voiceover example](youtube-production/README.md#2-render-the-example-and-check-it).
+
+**Read-aloud test:** “A cyclist travels at three metres per second for four seconds. / How far does the cyclist travel? // The area under the graph is twelve metres.” Pause at the slashes; don’t read them aloud.
+
+### 4. Give ChatGPT a complete production brief
+
+Start a private chat or project. Provide only the permitted syllabus excerpt or PDF pages, the relevant spreadsheet row, the lesson language, and any original example or diagram. If ChatGPT cannot open a link, paste the approved excerpt, page reference, and row directly. You don’t need to share raw voice files to plan the lesson; the script and measured take durations are enough. Replace the bracketed fields in this prompt:
+
+> Help me produce lesson [lesson ID] for [audience] in [lesson language]. Use [syllabus code, edition, page or section, and objective code] and the supplied excerpt as the source of scope. Explain any mismatch before drafting; do not guess a syllabus code or invent evidence. Use one measurable objective and an original worked example with checked numbers, units, and diagrams. Start the video by stating the objective, pause for a practice question, and finish by answering the objective.
+>
+> First give me a narration script and a scene-by-scene storyboard. I’ll record my own voice and send you the take durations. Then align the visuals and draft captions to those recordings. Provide runnable Manim source for a 1920 × 1080, 30 fps preview, a student worksheet with a new example, and a separate teacher key with reasoning and marks. Include a proposed title and description in the lesson language. List anything that still needs verification. Do not upload or publish anything.
+
+### 5. Render and review before sharing
+
+Mark the row **Ready to render** once the objective and source are verified, the script and worksheet test the same skill, and the chosen recordings and visual assets are ready. Render on your computer or adapt a copy of the [Colab example](youtube-production/README.md#make-the-video-in-the-cloud-phone-or-tablet). The stock notebook renders the demo only; it does not turn a ChatGPT prompt into a finished video. Play the preview all the way through on a phone. Check the calculations, labels, captions, audio, and any private information that might appear. Verify student materials separately from the teacher key. Follow the [publishing checklist](youtube-production/README.md#quality-checklist-before-publishing) before releasing anything, and test the exact public video link before adding a QR code to the student release.
 
 ## Conclusion
 
