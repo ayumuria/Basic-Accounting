@@ -6,17 +6,20 @@ Make a short teaching video or plan a physics lesson. You can try the video exam
 
 By the end of this guide, you’ll be able to:
 
-1. Create and play a short teaching video on your computer.
+1. Create and play a short teaching video on your computer or in a browser.
 2. Use Creator Studio to draft a physics lesson with one clear learning goal.
 3. Find the matching worksheet resources and check the lesson before sharing it.
 
 ## Table of contents
 
 1. **Make your first video:** [Windows](#make-your-first-video-on-windows) · [macOS](youtube-production/README.md#macos-quick-start) · [Linux](youtube-production/README.md#linux-quick-start-ubuntu-and-debian)
-2. [Run Creator Studio locally](#run-creator-studio-locally)
-3. [Lesson planning resources](#lesson-planning-resources)
-4. [Drafts and developer reference](#drafts-and-developer-reference)
-5. [Conclusion](#conclusion)
+2. [Set up ChatGPT and check dependencies](youtube-production/README.md#set-up-chatgpt-and-choose-your-tools)
+3. [Make the video in the cloud from your phone or tablet](youtube-production/README.md#make-the-video-in-the-cloud-phone-or-tablet)
+4. [Run Creator Studio locally](#run-creator-studio-locally)
+5. [Lesson planning resources](#lesson-planning-resources)
+6. [Quality checklist before publishing](youtube-production/README.md#quality-checklist-before-publishing)
+7. [Drafts and developer reference](#drafts-and-developer-reference)
+8. [Conclusion](#conclusion)
 
 ## Make your first video on Windows
 
