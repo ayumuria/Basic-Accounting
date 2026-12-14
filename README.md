@@ -2,8 +2,21 @@
 
 Make a short teaching video or plan a physics lesson. You can try the video example **without installing Creator Studio**.
 
-- **Teachers and first-time users:** Make your first video on [Windows](#make-your-first-video-on-windows), [macOS](youtube-production/README.md#macos-quick-start), or [Linux](youtube-production/README.md#linux-quick-start-ubuntu-and-debian).
-- **If you want the planning app:** [Run Creator Studio locally](#run-creator-studio-locally).
+## Objectives
+
+By the end of this guide, you’ll be able to:
+
+1. Create and play a short teaching video on your computer.
+2. Use Creator Studio to draft a physics lesson with one clear learning goal.
+3. Find the matching worksheet resources and check the lesson before sharing it.
+
+## Table of contents
+
+1. **Make your first video:** [Windows](#make-your-first-video-on-windows) · [macOS](youtube-production/README.md#macos-quick-start) · [Linux](youtube-production/README.md#linux-quick-start-ubuntu-and-debian)
+2. [Run Creator Studio locally](#run-creator-studio-locally)
+3. [Lesson planning resources](#lesson-planning-resources)
+4. [Drafts and developer reference](#drafts-and-developer-reference)
+5. [Conclusion](#conclusion)
 
 ## Make your first video on Windows
 
@@ -55,6 +68,8 @@ Creator Studio is a local prototype for planning lessons. It creates editable dr
 - [Subscribe and Bell Brand Kit](brand-kit/subscribe/README.md): palettes, icons, and overlays for Physics, Math, and PlayLab.
 
 For a draft you plan to publish, check the concept, audio, captions, and timing. Give learners time to try a question before you show the answer, then check whether they can apply the same idea to a new problem. Distinguish official practical assessments from enrichment. The CSCA and TKA examples are not official practical exam components.
+
+## Drafts and developer reference
 
 <details>
 <summary>Manage, save, and back up drafts</summary>
@@ -142,3 +157,10 @@ Use `id` for Indonesian or `en` for English. The optional `brief` can include `d
 See the [Creator Studio integration roadmap](docs/CREATOR-AGENTS.md) for planned work. No Google, vidIQ, or AI service keys are required to try the local app.
 
 </details>
+
+## Conclusion
+
+- **Video:** You’re done with the first exercise when `SpeedTimeDemo.mp4` plays and shows **12 m** after the pause. It’s a silent practice clip.
+- **Lesson draft:** You’re ready to review when the learning goal, explanation, and worksheet all test the same idea. Try a new example to check whether students can apply it.
+
+When you’re ready to make a full lesson, [add your own voiceover and use the matching worksheet](youtube-production/README.md#2-render-the-example-and-check-it). Review the result before publishing.
