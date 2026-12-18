@@ -19,6 +19,7 @@ if (-not (Get-Command winget -ErrorAction SilentlyContinue)) {
   throw "winget is unavailable. Update App Installer from Microsoft Store, then rerun this script."
 }
 
+Install-WingetPackage "Git.Git" "Git for Windows"
 Install-WingetPackage "OpenJS.NodeJS.24" "Node.js 24 (includes npm)"
 Install-WingetPackage "Rustlang.Rustup" "Rustup"
 Install-WingetPackage "Python.Python.3.12" "Python 3.12"
