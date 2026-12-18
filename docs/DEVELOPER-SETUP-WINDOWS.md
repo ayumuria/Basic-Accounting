@@ -74,6 +74,7 @@ The browser's optional American-English example depends on a local `en-US` speec
 | Rust 1.100.1 + Cargo | Axum/Tokio/SQLx application and tests |
 | Python 3.12 + Pillow | Local video-rendering script |
 | FFmpeg + ffprobe | Video/audio assembly and media inspection |
+| eSpeak NG | Optional offline narration track for the video renderer; not used for your microphone recording |
 | uv + Manim 0.22.1 | Optional teaching-video demo |
 | PostgreSQL 17 | Optional persistent voice recording library |
 
