@@ -104,7 +104,7 @@ async function loadTakes(){
   try{
     const takes=await (await voiceRequest(endpoint)).json();
     for(const t of takes){
-      const label=[t.language==="id"?"Bahasa Indonesia":"English",{casual:"Santai",bright:"Semangat",pro:"Profesional",formal:"Formal"}[t.style],
+      const label=[t.language==="id"?"Style 1 · Pure Indonesia Natural":"Style 2 · American Casual English",
         new Date(t.created_at).toLocaleString("id-ID")].join(" · ");
       appendTake(label,t.elapsed,"PhysicsEcosystem-suara-"+t.language+"-"+t.style+"-"+t.created_at+"."+takeExtension(t.mime),null,t);
     }
