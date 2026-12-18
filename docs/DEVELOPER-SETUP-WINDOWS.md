@@ -15,7 +15,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 .\scripts\setup-windows.ps1
 ```
 
-The script installs Node.js 24/npm, Rustup and the pinned Rust 1.100.1 toolchain, Python 3.12, FFmpeg/ffprobe, and uv. It then runs `npm ci`, creates a local Python virtual environment, installs Pillow, builds Tailwind CSS, checks Voice Studio JavaScript, and runs Rust formatting and tests.
+The script installs Git for Windows, Node.js 24/npm, Rustup and the pinned Rust 1.100.1 toolchain, Python 3.12, FFmpeg/ffprobe, and uv. It then runs `npm ci`, creates a local Python virtual environment, installs Pillow, builds Tailwind CSS, checks Voice Studio JavaScript, and runs Rust formatting and tests.
 
 To install PostgreSQL 17 as well:
 
@@ -69,6 +69,7 @@ The browser's optional American-English example depends on a local `en-US` speec
 
 | Tool / library | Purpose |
 | --- | --- |
+| Git for Windows | Clone and update the repository |
 | Node.js 24 + npm | Tailwind CSS build and frontend checks |
 | Tailwind CSS 4 | Stylesheet generation, installed from package-lock.json |
 | Rust 1.100.1 + Cargo | Axum/Tokio/SQLx application and tests |
