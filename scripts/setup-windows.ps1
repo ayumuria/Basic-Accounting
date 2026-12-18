@@ -24,6 +24,7 @@ Install-WingetPackage "Rustlang.Rustup" "Rustup"
 Install-WingetPackage "Python.Python.3.12" "Python 3.12"
 Install-WingetPackage "Gyan.FFmpeg" "FFmpeg and ffprobe"
 Install-WingetPackage "astral-sh.uv" "uv Python tool runner"
+Install-WingetPackage "eSpeak-NG.eSpeak-NG" "eSpeak NG (optional local narration renderer)"
 
 if ($IncludeDatabase) {
   Install-WingetPackage "PostgreSQL.PostgreSQL.17" "PostgreSQL 17"
@@ -61,6 +62,7 @@ py -3.12 --version
 ffmpeg -version | Select-Object -First 1
 ffprobe -version | Select-Object -First 1
 uv --version
+if (Get-Command espeak-ng -ErrorAction SilentlyContinue) { espeak-ng --version } else { Write-Warning "eSpeak NG command is not on PATH yet; reopen PowerShell and verify it before using the offline narration renderer." }
 
 Write-Host "`n== Build CSS and check JavaScript ==" -ForegroundColor Cyan
 npm run css:build
