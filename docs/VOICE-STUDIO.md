@@ -1,20 +1,34 @@
-# Record a voice sample for Physics Ecosystem
+# Voice Studio · Two YouTube Narration Profiles
 
-Open **Voice Studio** from Creator Studio, or visit `http://127.0.0.1:18081/voice-studio` in Chrome or Edge on the computer running the app. Select a language and style, then select **Start recording** (**Mulai rekam** in the Indonesian interface). Allow microphone access. Camera access is not requested. Wait for the countdown, leave about one second of silence, and read the sample. Select **Stop** (**Berhenti**) and wait for the local save message (**Tersimpan di database lokal**). Then play the preview or download a copy.
+Open **Voice Studio** from Creator Studio, or visit `http://127.0.0.1:18081/voice-studio` in Chrome or Edge on the computer running the app. Choose one of the two profiles, allow microphone access, and record your own voice. Camera access is not requested.
 
-## Record eight takes
+## Profile 1 — Pure Indonesian Natural
 
-Record each style in both English and Bahasa Indonesia. Start with **Relaxed** (**Santai**), then try **Energetic** (**Semangat**), **Professional** (**Profesional**), and **Formal**. Use Relaxed for everyday narration, Energetic for openings or predictions, Professional for concept explanations, and Formal for methods and conclusions. Use the same physics topic in each take so you can compare pacing and expression.
+- Language: Indonesian only.
+- Delivery: relaxed, clear, friendly, and conversational.
+- Use natural Indonesian phrasing. Avoid unnecessary English filler or forced announcer-style delivery.
+- Follow the pause marks: `/` is a short pause (about 0.4–0.6 seconds); `//` is a longer beat (about 0.8–1.2 seconds).
 
-- Choose a quiet room. Keep the microphone steady, roughly 15–20 cm from your mouth and slightly to one side. Record without background music, reverb, or a noise gate.
-- `/` marks a short pause; `//` marks a longer beat. Do not read the symbols aloud. Capital letters in the pronunciation guide mark syllable stress.
-- Read the original English line in your own voice. The Indonesian phonetic guide is approximate. Slow down on unfamiliar sounds, not the whole sentence. Practise the *th* sounds in *think* and *this* and an unrolled English *r*. The word button uses a local en-US voice if the browser provides one.
-- Completed recordings are saved to local PostgreSQL when configured. If the database is unavailable, download the recording before closing the tab. Nothing is uploaded to a voice provider or to YouTube. Each take is limited to three minutes.
+## Profile 2 — American Casual English
 
-You can use the original recording as narration without cloning it. Before sending a sample to a provider to create or update a voice model, obtain separate approval. No similarity score is promised. Listen for tone, articulation, rhythm, and natural phrasing.
+- Language: English, with General American pronunciation as the target.
+- Delivery: relaxed conversational American English, like a friendly YouTube educator.
+- Keep the accent comfortable and authentic; do not exaggerate it.
+- Link words naturally, keep important accounting terms clear, and allow a little breathing room after key ideas.
+- The browser's local en-US speech voice is only an optional pronunciation example. It is not the saved recording and may not be available on every computer.
 
-## Local storage
+## Recording guidance
 
-Set `VOICE_DATABASE_URL` to a separate PostgreSQL database owned by the app user. Its migrations run automatically and are separate from the draft database. Use a private Unix socket or private network. The current single-user prototype runs on loopback and has no login. Do not expose it through a public reverse proxy. The library limits are 100 recordings, 8 MiB per recording, and 160 MiB of audio in total. Short audio files and metadata are saved together in one PostgreSQL transaction. Use `pg_dump` and test a restore before moving the database. For a multi-user VPS, add authentication, enforce access per owner, and consider private file storage as audio volume grows.
+1. Choose a quiet room. Keep the microphone steady, roughly 15–20 cm from your mouth and slightly to one side.
+2. Record without background music, reverb, or a noise gate. Keep about one second of silence at the beginning and end.
+3. Speak to one viewer, not to a large hall. Let the sentence finish before starting the next one.
+4. If you make a mistake, pause and repeat the sentence. Do not rush to fix it mid-sentence.
+5. Each take is limited to three minutes. Play the preview and download a backup before closing the tab.
 
-From the home page, open **Voice Library** to add WAV, WEBM, OGG, or M4A files, play or download them, edit metadata, or remove an entry. Removing an entry does not erase the original archive. General American is a pronunciation target for English narration; it does not change the original sample. Git ignores `local-voice/`. Do not upload it to the public repository.
+The recorder stores the original microphone audio. It does not clone, imitate, or synthesize a person's voice. The optional browser pronunciation example uses a local en-US system voice; it does not replace your recording.
+
+## Local storage and privacy
+
+Completed recordings are saved to local PostgreSQL when `VOICE_DATABASE_URL` is configured. If the database is unavailable, download the recording before closing the tab. Nothing is uploaded to a voice provider or to YouTube. The library limits are 100 recordings, 8 MiB per recording, and 160 MiB of audio in total.
+
+The current single-user prototype has no login. Keep it on localhost and do not expose it through a public reverse proxy. Do not upload private voice files to the public repository. Back up the local PostgreSQL database separately.
