@@ -52,6 +52,10 @@ For the finished version, [record your own voice and render the full lesson](#co
 
 **Next:** The [YouTube Production Starter](youtube-production/README.md) shows how to add your own voice, use the matching worksheet, and adapt the example for Mathematics, Biology, or Chemistry. You don’t need FFmpeg to make the first silent clip; install it when you’re ready to add audio.
 
+## Record your YouTube narration
+
+Voice Studio now has two recording profiles: **Pure Indonesia Natural** and **American Casual English**. It records your own microphone audio and provides natural pause marks in the sample scripts. See the [two-profile voice guide](docs/VOICE-STUDIO.md) and the [Windows dependency setup](docs/DEVELOPER-SETUP-WINDOWS.md).
+
 ## Run Creator Studio locally
 
 Creator Studio is a local prototype for planning lessons. It creates editable drafts from built-in rules. It does not use AI agents, fetch YouTube analytics, render videos, or publish them. It is separate from ScanGrade and ScanMeet and is not affiliated with vidIQ.

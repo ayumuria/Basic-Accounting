@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Voice Studio · Physics Ecosystem</title>
+<title>Voice Studio · Basic Accounting</title>
 <link rel="stylesheet" href="/app.css">
 <link rel="stylesheet" href="/voice.css">
 <script src="/voice-library.js" defer></script>
@@ -12,33 +12,27 @@
 <body>
 <main class="shell voice-page">
   <a href="/" class="voice-back">← Creator Studio</a>
-  <h1>Rekam sampel suara Bro</h1>
-  <p>Pilih bahasa dan gaya, baca teksnya, lalu dengarkan sebelum mengunduh. Mikrofon baru diminta setelah tombol <strong>Mulai rekam</strong> ditekan.</p>
+  <h1>Voice Studio · YouTube Narration</h1>
+  <p>Pilih salah satu dari dua profil, baca naskah dengan suara alami, lalu dengarkan hasil rekaman sebelum mengunduhnya. Mikrofon hanya diminta setelah tombol <strong>Mulai rekam</strong> ditekan.</p>
   <section class="panel voice-instructions" aria-labelledby="voice-rules">
     <h2 id="voice-rules">Sebelum mulai</h2>
     <ol>
       <li>Pakai ruangan tenang, tanpa musik. Jaga mikrofon sekitar 15–20 cm dari mulut dan sedikit menyamping.</li>
       <li><strong>/</strong> berarti jeda pendek sekitar ½ detik; <strong>//</strong> sekitar 1 detik. Jangan dibaca. Huruf kapital pada ejaan bantu menandai tekanan, bukan volume.</li>
       <li>Sisakan sekitar satu detik hening di awal dan akhir. Bicara seperti menjelaskan ke satu murid; jika salah, berhenti, tarik napas, lalu ulangi satu kalimat.</li>
-      <li>Mulai dari <strong>Santai</strong> untuk kedua bahasa. Rekam semangat, profesional, lalu formal. Jangan memaksakan suara lebih rendah atau aksen yang membuat Bro tegang.</li>
+      <li>Gunakan suara bicara alami. Jangan memaksakan aksen atau nada. Biarkan jeda mengikuti tanda <strong>/</strong> dan <strong>//</strong>, lalu sisakan sedikit ruang sebelum kalimat berikutnya.</li>
     </ol>
   </section>
   <section class="panel voice-recorder" aria-labelledby="sample-title">
     <div class="voice-choices">
-      <label for="voice-lang">Bahasa</label>
-      <select id="voice-lang"><option value="id">Bahasa Indonesia</option><option value="en">English · American pronunciation</option></select>
-      <label for="voice-style">Gaya</label>
-      <select id="voice-style">
-        <option value="casual">Santai · ngobrol dengan murid</option>
-        <option value="bright">Semangat · pembuka dan ajakan</option>
-        <option value="pro">Profesional · menjelaskan konsep</option>
-        <option value="formal">Formal · metode dan kesimpulan</option>
-      </select>
+      <label for="voice-lang">Profil suara</label>
+      <select id="voice-lang"><option value="id">Style 1 · Pure Indonesia Natural</option><option value="en">Style 2 · American Casual English</option></select>
+      <input id="voice-style" type="hidden" value="casual">
     </div>
     <h2 id="sample-title">Teks baca</h2>
     <p id="voice-direction"></p>
     <div id="voice-example" hidden>
-      <p>Dengarkan satu putaran, lalu tirukan ritme dan jedanya dengan suara Bro sendiri.</p>
+      <p>Dengarkan contoh ritme, lalu rekam suara asli kamu dengan tempo dan jeda yang nyaman.</p>
       <div class="voice-actions">
         <button id="voice-play" type="button" class="subtle">▶ Putar contoh American English</button>
         <button id="voice-play-slow" type="button" class="subtle">Putar lebih pelan</button>

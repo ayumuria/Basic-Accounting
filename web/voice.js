@@ -2,10 +2,10 @@
 
 const scripts = {
   id: {
-    casual: {direction:"Hangat dan ringan, seperti ngobrol dengan satu murid. Boleh tersenyum sedikit.", text:[
-      "Pernah lihat dua orang mengukur benda yang sama, / tapi hasilnya tidak persis sama? // Itu wajar.",
-      "Yang penting, kita tahu apa yang diukur, / alat apa yang dipakai, / dan sejauh mana hasilnya bisa dipercaya.",
-      "Ayo mulai dengan satu contoh yang dekat: / mengukur lama ayunan bandul dengan stopwatch."
+    casual: {direction:"Bahasa Indonesia sepenuhnya. Hangat, jelas, dan santai seperti menjelaskan ke penonton YouTube. Jangan membaca terlalu cepat; beri jeda pendek dan panjang sesuai tanda.", text:[
+      "Pernah bertanya, / kenapa sebuah usaha perlu mencatat setiap transaksi? // Karena dari catatan itulah, kita bisa memahami kondisi keuangan usaha.",
+      "Misalnya, hari ini usaha menerima uang dari pelanggan. / Kita catat transaksinya, / tentukan akun yang terpengaruh, / lalu pastikan jumlah debit dan kredit tetap seimbang.",
+      "Santai saja, kita bahas langkah demi langkah. // Di akhir video, kamu akan lebih mudah memahami alur pencatatan transaksi."
     ]},
     bright: {direction:"Lebih berenergi di kalimat pertama. Turunkan tempo saat mengajak murid berpikir.", text:[
       "Siap? // Hari ini kita punya tantangan kecil: / bisakah kita mengukur ayunan bandul dengan lebih konsisten?",
@@ -24,15 +24,15 @@ const scripts = {
     ]}
   },
   en: {
-    casual:{direction:"Santai seperti mengobrol. Tekan kata utama, bukan setiap suku kata.",text:[
-      "Have you ever tried to time a swing? // It sounds easy, / until you try it twice.",
-      "The two readings may be different. / That does not mean you did it wrong.",
-      "Let’s look at what we measured, / and see how we can make a better estimate."
+    casual:{direction:"General American English. Conversational and relaxed, like a friendly YouTube creator. Use natural linking, clear key words, and real pauses; avoid an exaggerated accent.",text:[
+      "Have you ever wondered, / why every business needs to keep track of its transactions? // It is actually pretty simple.",
+      "When a customer pays the business, / we record what happened, / choose the accounts involved, / and make sure the debit and credit stay balanced.",
+      "So, let’s take it one step at a time. // By the end of this video, you’ll have a much clearer picture of how it works."
     ],cue:[
-      "hav yuh EV-er traid tuh TAIM uh SWING? // it SAUNDZ EE-zee / un-TIL yuh TRAI it TWAIS.",
-      "dhuh TOO REE-dingz mei bee DIF-rent. / dhat duz naat MEEN yuh DID it RONG.",
-      "lets LOOK et wat wee MEH-zherd / en SEE hau wee ken MEIK uh BEH-der ES-tuh-mit."
-    ],words:["swing","reading","measure","estimate"]},
+      "hav yuh EV-er WUN-derd / wai EV-ree BIZ-ness needz tuh keep TRAK uhv its tran-ZAK-shuhnz? // it iz AK-choo-uh-lee PRIT-ee SIM-puhl.",
+      "when uh KUS-tuh-mer PEIZ dhuh BIZ-ness / wee rih-KORD wat HAP-und / CHOOZ dhi uh-KAUNTS in-VOLVD / en MEIK shoor dhuh DEB-it en KRED-it stei BAL-uhnst.",
+      "soh lets TEIK it WUN step uh uh TAIM. // bai dhi END uhv dhis VID-ee-oh / yool hav uh MUCH KLEER-er PIK-cher uhv hau it WERKS."
+    ],words:["business","transaction","customer","balanced"]},
     bright:{direction:"Senyum di pembuka. Beri jeda sungguhan sebelum dan sesudah prediksi.",text:[
       "Here’s a quick challenge. // Can you predict what will happen if we make the pendulum longer?",
       "Will it swing faster, / slower, / or at the same rate? // Take a moment before you answer.",
@@ -177,8 +177,8 @@ async function start(){
   stopExample();
   const run=++pending;
   const language=$("voice-lang").value, style=$("voice-style").value;
-  const name=language+"-"+style;
-  const label=$("voice-lang").selectedOptions[0].textContent+" · "+$("voice-style").selectedOptions[0].textContent;
+  const name=language==="id"?"indonesia-natural":"american-casual";
+  const label=language==="id"?"Style 1 · Pure Indonesia Natural":"Style 2 · American Casual English";
   lock(true);
   status("Izinkan mikrofon di browser. Kamera tidak dipakai.");
   try{
@@ -197,7 +197,7 @@ async function start(){
       const blob=new Blob(chunks,{type});
       chunks=[];release();
       if(blob.size<100){status("Belum ada cukup audio. Mulai lagi dan baca teksnya.");return;}
-      const result=appendTake(label,elapsed,"PhysicsEcosystem-suara-"+name+"-"+Date.now()+"."+extension,blob,null);
+      const result=appendTake(label,elapsed,"BasicAccounting-suara-"+name+"-"+Date.now()+"."+extension,blob,null);
       $("voice-library-status").textContent="";
       status("Rekaman selesai. Cek status simpan di bawah.");
       const params=new URLSearchParams({language,style,elapsed:String(elapsed)});
